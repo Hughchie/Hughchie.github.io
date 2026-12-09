@@ -453,6 +453,13 @@
     },
     {
       tag: 'SUB',
+      label: 'Honors & Awards — SM Foundation & NASA',
+      hint: 'Credentials',
+      keywords: 'honors awards sm foundation college scholar nasa space apps global nominee',
+      action: () => switchTab('credentials', { subtab: 'honors', updateHash: true, scrollTop: true })
+    },
+    {
+      tag: 'SUB',
       label: 'Certifications — TESDA & Cisco',
       hint: 'Credentials',
       keywords: 'certifications tesda java nc iii 360 hours cisco python credly',
