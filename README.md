@@ -1,17 +1,15 @@
-# Hugh Benedict Abante — Web Portfolio
+# Hugh Benedict Abante (`H_abante`) — Web Portfolio
 
-Zero-dependency static web portfolio featuring an **Editorial Architectural** 5-tab layout (`Intro`, `Experience`, `Projects`, `Credentials`, `About`), interactive sub-tab filters, an atmospheric telemetry `<canvas>` backdrop, `Ctrl+K` quick-jump palette, and a built-in **Print / Save-as-PDF A4 CV** stylesheet.
+Zero-dependency static web portfolio featuring a **6-page Editorial Architectural layout** (`Intro`, `Experience`, `Projects`, `Credentials`, `About`, `Contact`), real project screenshots, event & certificate verification lightboxes, `Ctrl+K` quick-jump palette, and a direct downloadable PDF CV (`Hugh_Benedict_Abante_CV.pdf`).
 
 ## Files
-- `index.html` — 5 primary tabs, editorial hero & subject list, project case-study modal, contact composer, and Open Graph metadata.
-- `styles.css` — Midnight/cyan/teal/amber editorial design system, responsive breakpoints, and `@media print` A4 CV layout.
-- `app.js` — Telemetry `<canvas>` animation, tab/sub-tab router, Command Palette (`Ctrl+K`), live PHT clock, and contact utilities.
+- `index.html` — 6 dedicated pages (`Intro`, `Experience`, `Projects`, `Credentials`, `About`, `Contact`), case-study & lightbox modals, and Open Graph metadata.
+- `styles.css` — Midnight/cyan/teal/amber editorial design system and responsive desktop/mobile layouts.
+- `app.js` — Telemetry `<canvas>` backdrop, 6-tab router, clickable project case studies, image verification lightbox, `Ctrl+K` Command Palette, and live PHT clock.
+- `Hugh_Benedict_Abante_CV.pdf` — Downloadable 1-page A4 PDF CV.
+- `assets/` — Curated portrait, real CoWorkOS & Mayon Radar Watch screenshots, BU CpE event photos, and verified certificates/awards.
 
 ## Deploy Free to GitHub Pages (`Hughchie`)
-1. Create a new public repository on GitHub named **`Hughchie.github.io`** (or `portfolio`).
-2. Push or upload `index.html`, `styles.css`, `app.js`, and `README.md` to the `main` branch root.
-3. In GitHub **Settings → Pages**, ensure **Source** is set to **Deploy from a branch** → **`main`** / **`/ (root)`**.
-4. Your portfolio will be live at **`https://hughchie.github.io/`** within ~1 minute.
-
-## Printing / Saving as PDF CV
-Click **Save CV** in the floating navigation bar (or press `Ctrl+K` → **Print / Save Complete CV as PDF**). The print stylesheet formats Experience, Projects, Education, Certifications, and Skills onto clean white A4 pages.
+1. Push `index.html`, `styles.css`, `app.js`, `Hugh_Benedict_Abante_CV.pdf`, `README.md`, and `assets/` to the root of **`Hughchie.github.io`** on branch `main`.
+2. In GitHub **Settings → Pages**, ensure **Source** is **Deploy from a branch** → **`main`** / **`/ (root)`**.
+3. Live URL: **`https://hughchie.github.io/`**.

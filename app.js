@@ -1,28 +1,86 @@
 /* ==========================================================================
-   HUGH BENEDICT ABANTE — EDITORIAL ARCHITECTURAL PORTFOLIO ENGINE
-   5-Tab Navigation, Filter Sub-Tabs, Telemetry Canvas, Ctrl+K, Modals & CV
+   HUGH BENEDICT ABANTE (H_abante) — 6-PAGE EDITORIAL PORTFOLIO ENGINE
+   6-Tab Routing, Full-Card Case Studies, Proof Lightbox, Ctrl+K & Telemetry
    ========================================================================== */
 
 (() => {
   'use strict';
 
   const TABS = [
-    { id: 'overview', num: '01', label: 'Intro', meta: 'Hero, Approach & 4 Main Subjects' },
-    { id: 'experience', num: '02', label: 'Experience', meta: 'BU Institute of CpE & Accelerate' },
-    { id: 'projects', num: '03', label: 'Projects', meta: 'NASA Space Apps & Java Swing OS' },
-    { id: 'credentials', num: '04', label: 'Credentials', meta: 'Bicol Univ., TESDA, Cisco & 7 Skills' },
-    { id: 'contact', num: '05', label: 'About & Contact', meta: 'Profile Bio, Principles & Email' }
+    { id: 'overview', num: '01', label: 'Intro', meta: 'Hero, Toolkit & Highlights' },
+    { id: 'experience', num: '02', label: 'Experience', meta: 'BU CpE & Accelerate Internship' },
+    { id: 'projects', num: '03', label: 'Projects', meta: 'CoWorkOS & Mayon Radar Watch' },
+    { id: 'credentials', num: '04', label: 'Credentials', meta: 'Bicol Univ., Honors, Certs & Skills' },
+    { id: 'about', num: '05', label: 'About', meta: 'Narrative & Working Principles' },
+    { id: 'contact', num: '06', label: 'Contact', meta: 'Email, LinkedIn, GitHub & CV' }
   ];
 
   const PROJECT_STUDIES = {
+    cowork: {
+      kicker: 'ACCELERATE INTEGRATED SOLUTIONS INC. · PROJECT LEAD',
+      title: 'Co-Working Space Booking & Wi-Fi Access Management System (CoWorkOS)',
+      html: `
+        <p>
+          Developed during my Full-Stack Developer Internship (120-hour Supervised Industry Learning) at
+          <strong>Accelerate Integrated Solutions Inc.</strong>, this Java Swing desktop console unifies client management,
+          room availability, bookings, temporary Wi-Fi access provisioning, and staff role-based access control over a shared SQL/JDBC database layer.
+        </p>
+        <div class="modal-shots-grid">
+          <figure class="modal-shot-card">
+            <img src="assets/cowork-rooms.png" alt="CoWorkOS Room Management interface" data-lightbox-src="assets/cowork-rooms.png" data-lightbox-title="CoWorkOS — Room Management" data-lightbox-caption="Room records, availability status, and workspace management built in Java Swing." />
+            <figcaption>Room Management Console (click to enlarge)</figcaption>
+          </figure>
+          <figure class="modal-shot-card">
+            <img src="assets/cowork-staff.png" alt="CoWorkOS Staff Account Management interface" data-lightbox-src="assets/cowork-staff.png" data-lightbox-title="CoWorkOS — Staff Account Management" data-lightbox-caption="Role-based staff accounts, authentication, and last-login tracking." />
+            <figcaption>Staff Account Management &amp; RBAC (click to enlarge)</figcaption>
+          </figure>
+        </div>
+        <div class="modal-spec-grid">
+          <div class="modal-spec-box">
+            <span class="eyebrow eyebrow-cyan">ROLE</span>
+            <strong>Project Lead (4-Intern Team)</strong>
+          </div>
+          <div class="modal-spec-box">
+            <span class="eyebrow eyebrow-teal">CORE STACK</span>
+            <strong>Java · Java Swing · CardLayout · JDBC · SQL</strong>
+          </div>
+        </div>
+        <div class="modal-code-panel">
+          <div class="modal-code-head">cowork_os / architecture foundations</div>
+          <pre>1  AuthSession   -> Staff login, password validation &amp; role-based access guard
+2  CardLayout    -> Modular sidebar switching (Clients, Rooms, Bookings, Wi-Fi, Staff)
+3  DatabasePool  -> Shared JDBC / SQL connection layer integrated across all 4 modules</pre>
+        </div>
+        <ul class="editorial-bullets">
+          <li><strong>Foundations Owned:</strong> Engineered staff login/session management, modular <code class="mono-inline">CardLayout</code> navigation, shared <code class="mono-inline">JDBC</code>/<code class="mono-inline">SQL</code> database connectivity, and unified UI styling.</li>
+          <li><strong>Team Delivery:</strong> Delegated feature modules across 4 interns, handled end-to-end integration into one build, and presented the completed system to Accelerate Integrated Solutions.</li>
+        </ul>
+        <div class="modal-actions">
+          <button type="button" class="btn-ghost" data-lightbox-src="assets/cert-accelerate-sil.jpg" data-lightbox-title="Accelerate Integrated Solutions — SIL Certificate (120 hrs)" data-lightbox-caption="Certificate of Enterprise Training Completion in Programming (Java) NC III, Aug 14, 2026.">
+            <span>View SIL Certificate (120 hrs) ↗</span>
+          </button>
+        </div>
+      `
+    },
     mayon: {
-      kicker: 'NASA SPACE APPS 2026 · GLOBAL NOMINEE',
+      kicker: 'NASA SPACE APPS CHALLENGE 2026 · LEGAZPI CITY (NOV 2026)',
       title: 'Mayon Radar Watch',
       html: `
         <p>
-          Created with <strong>Team Angkol Claude</strong> for the 2026 NASA Space Apps Challenge (Legazpi City),
-          <strong>Mayon Radar Watch</strong> turns NASA–ISRO NISAR satellite radar data into accessible disaster-readiness insight for Albay communities.
+          Built with <strong>Team Angkol Claude</strong> for the 2026 NASA Space Apps Challenge (Legazpi City),
+          <strong>Mayon Radar Watch</strong> translates NASA–ISRO NISAR satellite radar passes into an interactive 2D and 3D map
+          showing where fresh ash and volcanic material may have settled along Mayon's river channels in plain language.
         </p>
+        <div class="modal-shots-grid">
+          <figure class="modal-shot-card">
+            <img src="assets/mayon-2d.jpg" alt="Mayon Radar Watch 2D satellite view and Mi-isi channel analytics" data-lightbox-src="assets/mayon-2d.jpg" data-lightbox-title="Mayon Radar Watch — 2D Satellite & Channel Analytics" data-lightbox-caption="Mi-isi channel pass timeline and flagged material area in plain-language units." />
+            <figcaption>2D Satellite View &amp; Mi-isi Analytics (click to enlarge)</figcaption>
+          </figure>
+          <figure class="modal-shot-card">
+            <img src="assets/mayon-3d.jpg" alt="Mayon Radar Watch 3D satellite terrain view" data-lightbox-src="assets/mayon-3d.jpg" data-lightbox-title="Mayon Radar Watch — 3D Satellite Terrain View" data-lightbox-caption="3D terrain elevation and 6 km Permanent Danger Zone overlay around Mayon Volcano." />
+            <figcaption>3D Terrain &amp; Danger-Zone Overlay (click to enlarge)</figcaption>
+          </figure>
+        </div>
         <div class="modal-spec-grid">
           <div class="modal-spec-box">
             <span class="eyebrow">ROLE</span>
@@ -33,59 +91,27 @@
             <strong>NASA–ISRO NISAR SAR Telemetry</strong>
           </div>
         </div>
-        <p>
-          <strong>Community Impact:</strong> After volcanic eruptions, fresh ash and rock settle in Mayon's river channels, creating lahar hazards during heavy rainfall. Our interface translates radar shifts into plain-language guidance residents can read and act on immediately.
-        </p>
         <div class="honors-panel">
-          <div class="honor-item"><i class="dot-amber"></i><span>Global Nominee (Global Judging 2026)</span></div>
-          <div class="honor-item"><i class="dot-amber"></i><span>Challenge Winner · "Dancing with the SARs"</span></div>
           <div class="honor-item"><i class="dot-amber"></i><span>2nd Runner Up · Legazpi City</span></div>
+          <div class="honor-item"><i class="dot-amber"></i><span>Challenge Winner · "Dancing with the SARs"</span></div>
           <div class="honor-item"><i class="dot-amber"></i><span>Best Local Disaster Insight</span></div>
+          <div class="honor-item"><i class="dot-amber"></i><span>Global Nominee (Global Judging 2026)</span></div>
         </div>
-        <div style="margin-top:4px;">
+        <div class="modal-actions">
           <a href="https://bontojamesrod.github.io/Mayon-Radar-Watch/" target="_blank" rel="noopener noreferrer" class="btn-cyan">
-            <span>Open live web app</span>
+            <span>Launch live web app</span>
             <span class="arrow-ne" aria-hidden="true">↗</span>
           </a>
+          <button type="button" class="btn-ghost" data-lightbox-src="assets/honor-nasa-2nd.jpg" data-lightbox-title="NASA Space Apps 2026 — 2nd Runner Up" data-lightbox-caption="Official award slide for Team Angkol Claude (Mayon Radar Watch), Legazpi City, Nov 14–15, 2026.">
+            <span>View award slide ↗</span>
+          </button>
         </div>
-      `
-    },
-    cowork: {
-      kicker: 'ACCELERATE INTEGRATED SOLUTIONS INC. · PROJECT LEAD',
-      title: 'Co-Working Space Booking & Wi-Fi Access Management System',
-      html: `
-        <p>
-          Developed during my Full-Stack Developer Internship at <strong>Accelerate Integrated Solutions Inc.</strong>,
-          this Java Swing desktop system consolidates bookings, client records, room allocation, and temporary Wi-Fi access management into one unified application.
-        </p>
-        <div class="modal-spec-grid">
-          <div class="modal-spec-box">
-            <span class="eyebrow eyebrow-cyan">ROLE</span>
-            <strong>Project Lead (4-Intern Team)</strong>
-          </div>
-          <div class="modal-spec-box">
-            <span class="eyebrow eyebrow-teal">STACK</span>
-            <strong>Java · Java Swing · JDBC · SQL</strong>
-          </div>
-        </div>
-        <div class="modal-code-panel">
-          <div class="modal-code-head">cowork_os / architecture overview</div>
-          <pre>1  // Shared core foundations built for 4-intern integration
-2  AuthSession   -> Staff login &amp; role state guard
-3  CardLayout    -> Modular sidebar switching (Bookings, Clients, Rooms, Wi-Fi)
-4  DatabasePool  -> Shared JDBC / SQL connection layer across all 4 panels</pre>
-        </div>
-        <ul class="editorial-bullets">
-          <li><strong>Core Foundations:</strong> Engineered staff login and session management, modular sidebar navigation with <code class="mono-inline">CardLayout</code>, shared <code class="mono-inline">JDBC</code>/<code class="mono-inline">SQL</code> database connectivity, and unified UI styling.</li>
-          <li><strong>Team Delivery &amp; Integration:</strong> Delegated modules across 4 interns and handled end-to-end integration of every teammate's UI panel into one cohesive build.</li>
-          <li><strong>Stakeholder Delivery:</strong> Presented the completed application to Accelerate Integrated Solutions.</li>
-        </ul>
       `
     }
   };
 
   /* ------------------------------------------------------------------------
-     1. REFINED ATMOSPHERIC TELEMETRY CANVAS (SUBTLE CONSTELLATION & ARCS)
+     1. SUBTLE ATMOSPHERIC TELEMETRY CANVAS
   ------------------------------------------------------------------------ */
   function initTelemetryCanvas() {
     const canvas = document.getElementById('telemetry-canvas');
@@ -103,13 +129,13 @@
     const startTime = performance.now();
 
     function createParticles() {
-      const count = Math.min(Math.max(Math.floor((width * height) / 36000), 18), 46);
+      const count = Math.min(Math.max(Math.floor((width * height) / 40000), 16), 40);
       particles = Array.from({ length: count }, () => ({
         x: Math.random() * width,
         y: Math.random() * height,
-        vx: (Math.random() - 0.5) * 0.18,
-        vy: (Math.random() - 0.5) * 0.18,
-        r: Math.random() * 1.4 + 0.7,
+        vx: (Math.random() - 0.5) * 0.16,
+        vy: (Math.random() - 0.5) * 0.16,
+        r: Math.random() * 1.3 + 0.65,
         teal: Math.random() < 0.28
       }));
     }
@@ -129,12 +155,12 @@
 
     function drawTelemetryGrid(t) {
       const spacing = width < 768 ? 58 : 78;
-      const offsetX = smoothPointer.nx * -12;
-      const offsetY = smoothPointer.ny * -10;
+      const offsetX = smoothPointer.nx * -10;
+      const offsetY = smoothPointer.ny * -8;
 
       ctx.save();
       ctx.lineWidth = 1;
-      ctx.strokeStyle = 'rgba(148, 197, 255, 0.032)';
+      ctx.strokeStyle = 'rgba(148, 197, 255, 0.028)';
 
       for (let x = (offsetX % spacing) - spacing; x < width + spacing; x += spacing) {
         ctx.beginPath();
@@ -150,14 +176,13 @@
         ctx.stroke();
       }
 
-      // Delicate orbital SAR arcs centered softly behind hero
-      const cx = width * 0.5 + smoothPointer.nx * -18;
-      const cy = height * 0.44 + smoothPointer.ny * -14;
+      const cx = width * 0.5 + smoothPointer.nx * -16;
+      const cy = height * 0.44 + smoothPointer.ny * -12;
       const baseRadius = Math.min(width, height) * 0.24;
-      [0.75, 1.25, 1.75].forEach((mult, idx) => {
+      [0.8, 1.3, 1.8].forEach((mult, idx) => {
         ctx.beginPath();
         ctx.setLineDash(idx === 1 ? [4, 9] : []);
-        ctx.strokeStyle = `rgba(56, 189, 248, ${0.065 - idx * 0.016})`;
+        ctx.strokeStyle = `rgba(56, 189, 248, ${0.055 - idx * 0.014})`;
         ctx.arc(cx, cy, baseRadius * mult, 0, Math.PI * 2);
         ctx.stroke();
       });
@@ -165,16 +190,16 @@
       ctx.setLineDash([]);
       const angle = t * 0.00014;
       ctx.beginPath();
-      ctx.strokeStyle = 'rgba(45, 212, 191, 0.16)';
+      ctx.strokeStyle = 'rgba(45, 212, 191, 0.14)';
       ctx.lineWidth = 1.2;
-      ctx.arc(cx, cy, baseRadius * 1.25, angle, angle + 0.65);
+      ctx.arc(cx, cy, baseRadius * 1.3, angle, angle + 0.65);
       ctx.stroke();
       ctx.restore();
     }
 
     function drawParticles() {
-      const linkDist = 148;
-      const mouseDist = 180;
+      const linkDist = 142;
+      const mouseDist = 175;
 
       for (let i = 0; i < particles.length; i++) {
         const p = particles[i];
@@ -188,7 +213,7 @@
         }
 
         ctx.beginPath();
-        ctx.fillStyle = p.teal ? 'rgba(45, 212, 191, 0.36)' : 'rgba(125, 211, 252, 0.34)';
+        ctx.fillStyle = p.teal ? 'rgba(45, 212, 191, 0.34)' : 'rgba(125, 211, 252, 0.32)';
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
         ctx.fill();
 
@@ -198,7 +223,7 @@
           const dy = p.y - q.y;
           const distSq = dx * dx + dy * dy;
           if (distSq < linkDist * linkDist) {
-            const alpha = (1 - Math.sqrt(distSq) / linkDist) * 0.1;
+            const alpha = (1 - Math.sqrt(distSq) / linkDist) * 0.09;
             ctx.beginPath();
             ctx.strokeStyle = `rgba(56, 189, 248, ${alpha.toFixed(3)})`;
             ctx.lineWidth = 0.8;
@@ -212,7 +237,7 @@
         const mdy = p.y - pointer.y;
         const mDistSq = mdx * mdx + mdy * mdy;
         if (mDistSq < mouseDist * mouseDist) {
-          const alpha = (1 - Math.sqrt(mDistSq) / mouseDist) * 0.22;
+          const alpha = (1 - Math.sqrt(mDistSq) / mouseDist) * 0.2;
           ctx.beginPath();
           ctx.strokeStyle = `rgba(45, 212, 191, ${alpha.toFixed(3)})`;
           ctx.lineWidth = 0.85;
@@ -246,7 +271,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     2. PRIMARY 5-TAB CONTROLLER & SUB-TAB FILTER ENGINE
+     2. 6-TAB CONTROLLER
   ------------------------------------------------------------------------ */
   let activeTabId = 'overview';
 
@@ -270,42 +295,14 @@
     const items = Array.from(scope.querySelectorAll('.reveal-item')).filter((el) => el.getClientRects().length > 0);
     items.forEach((item, i) => {
       item.classList.remove('is-entering');
-      item.style.setProperty('--i', String(Math.min(i, 8)));
+      item.style.setProperty('--i', String(Math.min(i, 7)));
       void item.offsetWidth;
       item.classList.add('is-entering');
       item.addEventListener('animationend', () => item.classList.remove('is-entering'), { once: true });
     });
   }
 
-  function activateSubtab(groupName, subtabValue, animate = false) {
-    const bar = document.querySelector(`[data-subtab-group="${groupName}"]`);
-    const container = document.querySelector(`[data-subtab-content="${groupName}"]`);
-    if (!bar || !container) return;
-
-    const buttons = Array.from(bar.querySelectorAll('.filter-btn'));
-    const targetValue = buttons.some((b) => b.dataset.subtab === subtabValue) ? subtabValue : 'all';
-
-    buttons.forEach((btn) => {
-      const match = btn.dataset.subtab === targetValue;
-      btn.classList.toggle('is-active', match);
-      btn.setAttribute('aria-selected', String(match));
-    });
-
-    const items = Array.from(container.querySelectorAll('[data-item-group]'));
-    items.forEach((item) => {
-      const match = targetValue === 'all' || item.dataset.itemGroup === targetValue;
-      item.classList.toggle('is-subtab-hidden', !match);
-    });
-
-    if (container.classList.contains('projects-grid') || container.classList.contains('contact-layout')) {
-      const visibleCount = items.filter((it) => !it.classList.contains('is-subtab-hidden')).length;
-      container.style.gridTemplateColumns = visibleCount === 1 ? 'minmax(0, 1fr)' : '';
-    }
-
-    if (animate) staggerItems(container);
-  }
-
-  function switchTab(tabId, options = { subtab: null, updateHash: true, scrollTop: true }) {
+  function switchTab(tabId, options = { updateHash: true, scrollTop: true }) {
     const valid = TABS.find((t) => t.id === tabId) || TABS[0];
     activeTabId = valid.id;
 
@@ -326,10 +323,6 @@
       panel.classList.toggle('is-active', panel.dataset.panel === valid.id);
     });
 
-    if (options.subtab) {
-      activateSubtab(valid.id, options.subtab);
-    }
-
     staggerItems(tabPanels.find((p) => p.dataset.panel === valid.id));
 
     if (options.updateHash && history.replaceState) {
@@ -344,23 +337,14 @@
   function initTabs() {
     tabButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
-        switchTab(btn.dataset.tab, { subtab: 'all', updateHash: true, scrollTop: true });
+        switchTab(btn.dataset.tab, { updateHash: true, scrollTop: true });
       });
     });
 
     document.querySelectorAll('[data-tab-trigger]').forEach((el) => {
       el.addEventListener('click', () => {
-        const targetTab = el.dataset.tabTrigger;
-        const targetSubtab = el.dataset.subtabTarget || 'all';
         closeMobileDrawer();
-        switchTab(targetTab, { subtab: targetSubtab, updateHash: true, scrollTop: true });
-      });
-    });
-
-    document.querySelectorAll('[data-subtab-group]').forEach((bar) => {
-      const groupName = bar.dataset.subtabGroup;
-      bar.querySelectorAll('.filter-btn').forEach((btn) => {
-        btn.addEventListener('click', () => activateSubtab(groupName, btn.dataset.subtab, true));
+        switchTab(el.dataset.tabTrigger, { updateHash: true, scrollTop: true });
       });
     });
 
@@ -371,7 +355,7 @@
 
     const hash = window.location.hash.replace('#', '');
     const initialTab = TABS.some((t) => t.id === hash) ? hash : 'overview';
-    switchTab(initialTab, { subtab: null, updateHash: false, scrollTop: false });
+    switchTab(initialTab, { updateHash: false, scrollTop: false });
 
     if (document.fonts && document.fonts.ready) {
       document.fonts.ready.then(() => {
@@ -406,20 +390,16 @@
   }
 
   /* ------------------------------------------------------------------------
-     4. PRINT / SAVE-AS-PDF CV UTILITY
+     4. DIRECT PDF DOWNLOAD HELPER (FOR CTRL+K)
   ------------------------------------------------------------------------ */
-  function triggerPrintCV() {
-    closeMobileDrawer();
-    closeCmdModal();
-    closeProjectModal();
-    showToast('Opening Print / Save as PDF CV view...');
-    setTimeout(() => window.print(), 140);
-  }
-
-  function initPrintButtons() {
-    ['header-print-btn', 'mobile-header-print-btn', 'hero-print-btn', 'mobile-print-btn', 'footer-print-btn'].forEach((id) => {
-      document.getElementById(id)?.addEventListener('click', triggerPrintCV);
-    });
+  function downloadCVFile() {
+    const link = document.createElement('a');
+    link.href = 'Hugh_Benedict_Abante_CV.pdf';
+    link.download = 'Hugh_Benedict_Abante_CV.pdf';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    showToast('Downloading Hugh_Benedict_Abante_CV.pdf...');
   }
 
   /* ------------------------------------------------------------------------
@@ -435,56 +415,42 @@
       label: t.label,
       hint: t.meta,
       keywords: `${t.num} ${t.label} ${t.meta}`.toLowerCase(),
-      action: () => switchTab(t.id, { subtab: 'all', updateHash: true, scrollTop: true })
+      action: () => switchTab(t.id, { updateHash: true, scrollTop: true })
     })),
     {
-      tag: 'SUB',
-      label: 'Student Leadership (BU Institute of CpE)',
-      hint: 'Experience',
-      keywords: 'leadership academic director cpe challenge bicol university',
-      action: () => switchTab('experience', { subtab: 'leadership', updateHash: true, scrollTop: true })
-    },
-    {
-      tag: 'SUB',
-      label: 'Education — Bicol University BS CpE',
-      hint: 'Credentials',
-      keywords: 'education bicol university bs computer engineering degree',
-      action: () => switchTab('credentials', { subtab: 'education', updateHash: true, scrollTop: true })
-    },
-    {
-      tag: 'SUB',
-      label: 'Honors & Awards — SM Foundation & NASA',
-      hint: 'Credentials',
-      keywords: 'honors awards sm foundation college scholar nasa space apps global nominee',
-      action: () => switchTab('credentials', { subtab: 'honors', updateHash: true, scrollTop: true })
-    },
-    {
-      tag: 'SUB',
-      label: 'Certifications — TESDA & Cisco',
-      hint: 'Credentials',
-      keywords: 'certifications tesda java nc iii 360 hours cisco python credly',
-      action: () => switchTab('credentials', { subtab: 'certifications', updateHash: true, scrollTop: true })
-    },
-    {
       tag: 'PDF',
-      label: 'Print / Save Complete CV as PDF',
-      hint: 'Formatted A4 CV',
-      keywords: 'print pdf cv resume download save export',
-      action: triggerPrintCV
+      label: 'Download CV (PDF)',
+      hint: 'Hugh_Benedict_Abante_CV.pdf',
+      keywords: 'download cv pdf resume save file',
+      action: downloadCVFile
     },
     {
-      tag: 'APP',
-      label: 'Launch Mayon Radar Watch',
+      tag: 'CASE',
+      label: 'CoWorkOS — Case Study & Screenshots',
+      hint: 'Java Swing · JDBC · SQL',
+      keywords: 'cowork coworkos java swing jdbc sql accelerate case study',
+      action: () => { switchTab('projects', { updateHash: true, scrollTop: true }); openProjectModal('cowork'); }
+    },
+    {
+      tag: 'CASE',
+      label: 'Mayon Radar Watch — Case Study & Live App',
       hint: 'NASA Space Apps 2026',
-      keywords: 'mayon radar watch nasa space apps nisar live demo',
-      action: () => window.open('https://bontojamesrod.github.io/Mayon-Radar-Watch/', '_blank', 'noopener,noreferrer')
+      keywords: 'mayon radar watch nasa space apps nisar case study live',
+      action: () => { switchTab('projects', { updateHash: true, scrollTop: true }); openProjectModal('mayon'); }
     },
     {
-      tag: 'GIT',
-      label: 'Open GitHub Profile (Hughchie)',
-      hint: 'github.com/Hughchie',
-      keywords: 'github hughchie code repositories profile',
-      action: () => window.open('https://github.com/Hughchie', '_blank', 'noopener,noreferrer')
+      tag: 'CERT',
+      label: 'View TESDA Java NC III Certificate (360 hrs)',
+      hint: 'Verification Proof',
+      keywords: 'tesda java nc iii certificate proof 360 hours',
+      action: () => openLightbox('assets/cert-tesda-java.jpg', 'TESDA Programming (Java) NC III — Certificate of Completion', '360-hour TESDA TWSP completion issued Sep 8, 2026 by NRG Info-Tech Institute Inc.')
+    },
+    {
+      tag: 'CERT',
+      label: 'View Accelerate SIL Certificate (120 hrs)',
+      hint: 'Internship Proof',
+      keywords: 'accelerate sil internship certificate 120 hours proof',
+      action: () => openLightbox('assets/cert-accelerate-sil.jpg', 'Supervised Industry Learning — Programming (Java) NC III', '120 training hours completed Jul 22 – Aug 14, 2026 at Accelerate Integrated Solutions Inc.')
     },
     {
       tag: 'MAIL',
@@ -502,7 +468,7 @@
     if (!cmdResults) return;
     cmdResults.innerHTML = '';
     if (cmdFiltered.length === 0) {
-      cmdResults.innerHTML = '<div style="padding:16px;text-align:center;color:var(--ink-muted);font-family:var(--font-mono);font-size:0.78rem;">No matching section or action.</div>';
+      cmdResults.innerHTML = '<div style="padding:16px;text-align:center;color:var(--ink-muted);font-family:var(--font-mono);font-size:0.78rem;">No matching page or action.</div>';
       return;
     }
     cmdFiltered.forEach((item, idx) => {
@@ -577,20 +543,44 @@
         if (cmdModal?.classList.contains('is-open')) closeCmdModal();
         else openCmdModal();
       } else if (e.key === 'Escape') {
-        closeCmdModal();
-        closeProjectModal();
-        closeMobileDrawer();
+        if (lightboxModal?.classList.contains('is-open')) {
+          closeLightbox();
+        } else {
+          closeCmdModal();
+          closeProjectModal();
+          closeMobileDrawer();
+        }
       }
     });
   }
 
   /* ------------------------------------------------------------------------
-     6. CASE STUDY MODAL, CLOCK, COPY EMAIL, FORM & BACK TO TOP
+     6. PROJECT CASE STUDY MODAL & VERIFICATION LIGHTBOX
   ------------------------------------------------------------------------ */
   const projectModal = document.getElementById('project-modal');
   const projectModalKicker = document.getElementById('project-modal-kicker');
   const projectModalTitle = document.getElementById('project-modal-title');
   const projectModalBody = document.getElementById('project-modal-body');
+
+  const lightboxModal = document.getElementById('lightbox-modal');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const lightboxTitle = document.getElementById('lightbox-title');
+  const lightboxCaption = document.getElementById('lightbox-caption');
+
+  function openLightbox(src, title, caption) {
+    if (!lightboxModal || !lightboxImg) return;
+    lightboxImg.src = src;
+    lightboxImg.alt = title || 'Verified proof preview';
+    if (lightboxTitle) lightboxTitle.textContent = title || 'Visual Proof';
+    if (lightboxCaption) lightboxCaption.textContent = caption || '';
+    lightboxModal.classList.add('is-open');
+    lightboxModal.setAttribute('aria-hidden', 'false');
+  }
+
+  function closeLightbox() {
+    lightboxModal?.classList.remove('is-open');
+    lightboxModal?.setAttribute('aria-hidden', 'true');
+  }
 
   function openProjectModal(key) {
     const study = PROJECT_STUDIES[key];
@@ -607,14 +597,48 @@
     projectModal?.setAttribute('aria-hidden', 'true');
   }
 
-  function initProjectModals() {
-    document.querySelectorAll('[data-project-modal]').forEach((btn) => {
-      btn.addEventListener('click', () => openProjectModal(btn.dataset.projectModal));
+  function initModalsAndCards() {
+    // Direct links inside clickable project cards should navigate without opening modal
+    document.querySelectorAll('[data-stop-card-click]').forEach((el) => {
+      el.addEventListener('click', (e) => e.stopPropagation());
     });
+
+    // Clickable project cards + trigger buttons
+    document.querySelectorAll('[data-project-modal]').forEach((el) => {
+      const open = () => openProjectModal(el.dataset.projectModal);
+      el.addEventListener('click', open);
+      if (el.getAttribute('role') === 'button') {
+        el.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            open();
+          }
+        });
+      }
+    });
+
+    // Delegated lightbox triggers (works for both static thumbs and dynamically rendered modal images)
+    document.addEventListener('click', (e) => {
+      const trigger = e.target.closest('[data-lightbox-src]');
+      if (!trigger) return;
+      e.stopPropagation();
+      openLightbox(
+        trigger.dataset.lightboxSrc,
+        trigger.dataset.lightboxTitle,
+        trigger.dataset.lightboxCaption
+      );
+    });
+
     document.getElementById('project-modal-close')?.addEventListener('click', closeProjectModal);
     projectModal?.addEventListener('click', (e) => { if (e.target === projectModal) closeProjectModal(); });
+
+    document.getElementById('lightbox-close')?.addEventListener('click', closeLightbox);
+    lightboxModal?.addEventListener('click', (e) => { if (e.target === lightboxModal) closeLightbox(); });
   }
 
+  /* ------------------------------------------------------------------------
+     7. TOAST, CLIPBOARD, CLOCK & CONTACT FORM
+  ------------------------------------------------------------------------ */
   let toastTimer = null;
   function showToast(message) {
     const toast = document.getElementById('toast');
@@ -698,9 +722,8 @@
   initTelemetryCanvas();
   initTabs();
   initMobileDrawer();
-  initPrintButtons();
   initCommandPalette();
-  initProjectModals();
+  initModalsAndCards();
   initLiveBicolClock();
   initContactActions();
 })();

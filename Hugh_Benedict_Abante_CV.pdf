@@ -1,0 +1,136 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4460 >>
+stream
+0.043 0.071 0.129 rg
+BT /F2 20 Tf 45 794 Td (HUGH BENEDICT ABANTE) Tj ET
+0.008 0.518 0.780 rg
+BT /F2 9.4 Tf 45 776 Td (BS Computer Engineering Student  |  Java & Python Developer  |  Academic Director, BU CpE) Tj ET
+0.28 0.34 0.43 rg
+BT /F1 8.5 Tf 45 761 Td (Naga, Bicol Region, Philippines  |  abantehughcshsb@gmail.com  |  github.com/Hughchie) Tj ET
+BT /F1 8.5 Tf 45 749 Td (LinkedIn: linkedin.com/in/hugh-benedict-abante-467487386) Tj ET
+0.043 0.071 0.129 RG 1.4 w 45 740 m 550 740 l S
+0.008 0.518 0.780 rg
+BT /F2 9 Tf 45 722 Td (EXECUTIVE SUMMARY) Tj ET
+0.18 0.23 0.30 rg
+BT /F1 8.8 Tf 45 708 Td (BS Computer Engineering student at Bicol University \(2024-2028\) and SM Foundation College Scholar building) Tj ET
+BT /F1 8.8 Tf 45 696 Td (practical desktop and database-backed software with Java, Python, Java Swing, JDBC, and SQL. Experienced in) Tj ET
+BT /F1 8.8 Tf 45 684 Td (project management, full-stack internship team leadership, and university technical program coordination.) Tj ET
+0.008 0.518 0.780 rg
+BT /F2 9 Tf 45 660 Td (EXPERIENCE & LEADERSHIP) Tj ET
+0.80 0.85 0.90 RG 0.6 w 45 655 m 550 655 l S
+0.043 0.071 0.129 rg
+BT /F2 10 Tf 45 640 Td (Academic Director) Tj ET
+0.32 0.39 0.49 rg
+BT /F1 8.4 Tf 384 640 Td (Aug 2026 - Present  |  Polangui, On-site) Tj ET
+0.008 0.518 0.780 rg
+BT /F2 8.6 Tf 45 628 Td (BU Institute of Computer Engineers) Tj ET
+0.18 0.23 0.30 rg
+BT /F1 8.6 Tf 54 614 Td (- Lead academic programs and technical initiatives for Bicol University Computer Engineering students.) Tj ET
+BT /F1 8.6 Tf 54 602 Td (- Served as Event Head for CpE Challenge 2026 \(Breadboarding Competition\), coordinating 40 facilitators & participants.) Tj ET
+0.043 0.071 0.129 rg
+BT /F2 10 Tf 45 581 Td (Full-Stack Developer Intern \(Project Lead\)) Tj ET
+0.32 0.39 0.49 rg
+BT /F1 8.4 Tf 418 581 Td (Jul 2026 - Sep 2026  |  Remote) Tj ET
+0.008 0.518 0.780 rg
+BT /F2 8.6 Tf 45 569 Td (Accelerate Integrated Solutions Inc.  -  120-Hour Supervised Industry Learning) Tj ET
+0.18 0.23 0.30 rg
+BT /F1 8.6 Tf 54 555 Td (- Led a 4-intern team building the Co-Working Space Booking & Wi-Fi Access Management System in Java Swing.) Tj ET
+BT /F1 8.6 Tf 54 543 Td (- Engineered core foundations: staff login/session auth, CardLayout navigation, shared JDBC/SQL database layer.) Tj ET
+BT /F1 8.6 Tf 54 531 Td (- Delegated modules, integrated all 4 teammates' UI panels into one unified build, and presented to leadership.) Tj ET
+0.008 0.518 0.780 rg
+BT /F2 9 Tf 45 507 Td (FEATURED PROJECTS) Tj ET
+0.80 0.85 0.90 RG 0.6 w 45 502 m 550 502 l S
+0.043 0.071 0.129 rg
+BT /F2 10 Tf 45 487 Td (Co-Working Space Booking & Wi-Fi Access Management System \(CoWorkOS\)) Tj ET
+0.008 0.518 0.780 rg
+BT /F2 8.4 Tf 45 475 Td (Project Lead  |  Java, Java Swing, CardLayout, JDBC, SQL  |  Accelerate Integrated Solutions Inc.) Tj ET
+0.18 0.23 0.30 rg
+BT /F1 8.6 Tf 54 461 Td (- Unified desktop console managing client records, room allocation, bookings, temporary Wi-Fi access, and staff RBAC.) Tj ET
+0.043 0.071 0.129 rg
+BT /F2 10 Tf 45 440 Td (Mayon Radar Watch  -  NASA Space Apps Challenge 2026) Tj ET
+0.008 0.518 0.780 rg
+BT /F2 8.4 Tf 45 428 Td (Product Designer / UX Researcher  |  Team Angkol Claude  |  Legazpi City, Nov 2026) Tj ET
+0.18 0.23 0.30 rg
+BT /F1 8.6 Tf 54 414 Td (- Translates NASA-ISRO NISAR satellite radar data into plain-language lahar risk maps for Albay communities.) Tj ET
+BT /F1 8.4 Tf 54 402 Td (  Live App: https://bontojamesrod.github.io/Mayon-Radar-Watch/) Tj ET
+0.008 0.518 0.780 rg
+BT /F2 9 Tf 45 378 Td (EDUCATION) Tj ET
+0.80 0.85 0.90 RG 0.6 w 45 373 m 550 373 l S
+0.043 0.071 0.129 rg
+BT /F2 10 Tf 45 358 Td (Bicol University  -  Bachelor of Science \(BS\), Computer Engineering) Tj ET
+0.32 0.39 0.49 rg
+BT /F1 8.4 Tf 446 358 Td (Aug 2024 - May 2028) Tj ET
+0.18 0.23 0.30 rg
+BT /F1 8.6 Tf 54 344 Td (- Activities: BU Institute of Computer Engineers \(Academic Director\), ICpEP.se-BU.) Tj ET
+BT /F1 8.6 Tf 54 332 Td (- Relevant Coursework: Java Programming & OOP, SQL & Relational Databases, Computer Engineering Fundamentals.) Tj ET
+0.008 0.518 0.780 rg
+BT /F2 9 Tf 45 308 Td (HONORS, SCHOLARSHIPS & CERTIFICATIONS) Tj ET
+0.80 0.85 0.90 RG 0.6 w 45 303 m 550 303 l S
+0.043 0.071 0.129 rg
+BT /F2 8.8 Tf 45 288 Td (SM Foundation College Scholar) Tj ET
+0.18 0.23 0.30 rg
+BT /F1 8.6 Tf 186 288 Td ( - SM Foundation, Inc. \(Aug 2024\) | Awarded for academic merit.) Tj ET
+0.043 0.071 0.129 rg
+BT /F2 8.8 Tf 45 273 Td (Programming \(Java\) NC III \(360 hrs\)) Tj ET
+0.18 0.23 0.30 rg
+BT /F1 8.6 Tf 206 273 Td ( - NRG Info-Tech Institute Inc., TESDA TWSP \(Sep 2026\).) Tj ET
+0.043 0.071 0.129 rg
+BT /F2 8.8 Tf 45 258 Td (Supervised Industry Learning \(120 hrs\)) Tj ET
+0.18 0.23 0.30 rg
+BT /F1 8.6 Tf 214 258 Td ( - Programming \(Java\) NC III, Accelerate Integrated Solutions \(Aug 2026\).) Tj ET
+0.043 0.071 0.129 rg
+BT /F2 8.8 Tf 45 243 Td (NASA Space Apps 2026 - Legazpi City) Tj ET
+0.18 0.23 0.30 rg
+BT /F1 8.6 Tf 212 243 Td ( - Global Nominee, Challenge Winner \("Dancing with the SARs"\),) Tj ET
+BT /F1 8.6 Tf 54 231 Td (2nd Runner Up, and Best Local Disaster Insight \(Nov 2026\).) Tj ET
+0.043 0.071 0.129 rg
+BT /F2 8.8 Tf 45 216 Td (Python Essentials 1 - Cisco) Tj ET
+0.18 0.23 0.30 rg
+BT /F1 8.6 Tf 168 216 Td ( - Issued Sep 2025 | Credly: credly.com/badges/ba6dbac3-fd18-48c0-b2b0-87eb2c109ea3) Tj ET
+0.008 0.518 0.780 rg
+BT /F2 9 Tf 45 191 Td (CORE SKILLS \(7 VERIFIED\)) Tj ET
+0.80 0.85 0.90 RG 0.6 w 45 186 m 550 186 l S
+0.043 0.071 0.129 rg
+BT /F2 8.8 Tf 45 171 Td (Languages & UI:) Tj ET
+0.18 0.23 0.30 rg
+BT /F1 8.8 Tf 125 171 Td (Java, Python \(Programming Language\), Java Swing \(CardLayout & Unified UI Styling\)) Tj ET
+0.043 0.071 0.129 rg
+BT /F2 8.8 Tf 45 157 Td (Data & Backend:) Tj ET
+0.18 0.23 0.30 rg
+BT /F1 8.8 Tf 125 157 Td (Java Database Connectivity \(JDBC\), SQL \(Schema Design, Queries, Shared Session Layer\)) Tj ET
+0.043 0.071 0.129 rg
+BT /F2 8.8 Tf 45 143 Td (Leadership:) Tj ET
+0.18 0.23 0.30 rg
+BT /F1 8.8 Tf 125 143 Td (Project Management, Team Leadership, Technical Event Operations, Product UX Research) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000250 00000 n 
+0000000320 00000 n 
+0000000395 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4925
+%%EOF
