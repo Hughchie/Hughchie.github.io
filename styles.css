@@ -592,7 +592,7 @@ kbd {
   max-width: 1240px;
   width: 100%;
   margin: 0 auto;
-  min-height: 540px;
+  min-height: 520px;
   padding: 44px 52px;
   border: 1px solid rgba(232, 238, 245, 0.085);
   background:
@@ -600,6 +600,7 @@ kbd {
     rgba(6, 11, 22, 0.42);
   display: flex;
   align-items: center;
+  overflow: hidden;
 }
 
 .frame-corner {
@@ -618,8 +619,8 @@ kbd {
 .hero-split {
   width: 100%;
   display: grid;
-  grid-template-columns: minmax(0, 1.32fr) minmax(260px, 340px);
-  gap: 56px;
+  grid-template-columns: minmax(0, 1fr) 268px;
+  gap: 52px;
   align-items: center;
 }
 
@@ -659,48 +660,119 @@ kbd {
   gap: 12px;
 }
 
-/* Framed Real Portrait Card */
+/* Compact Editorial Portrait Dossier Card (Aligned & Blended into Midnight Palette) */
 .hero-portrait-card {
-  background: rgba(9, 15, 29, 0.78);
+  justify-self: end;
+  width: 100%;
+  max-width: 268px;
+  background: linear-gradient(180deg, rgba(11, 18, 34, 0.88) 0%, rgba(7, 12, 24, 0.92) 100%);
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
-  padding: 12px;
-  box-shadow: 0 24px 52px -20px rgba(0, 0, 0, 0.85);
+  padding: 24px 20px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  overflow: hidden;
+  box-shadow: 0 22px 48px -20px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(232, 238, 245, 0.05);
 }
 
-.portrait-frame {
-  border-radius: 8px;
+.portrait-ring {
+  position: relative;
+  width: 124px;
+  height: 124px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(56, 189, 248, 0.42);
+  background: #070d1b;
   overflow: hidden;
-  aspect-ratio: 1 / 1;
-  background: #0d1526;
-  border: 1px solid var(--line-soft);
+  flex-shrink: 0;
+  box-shadow: 0 0 28px -8px rgba(56, 189, 248, 0.35), 0 12px 24px -10px rgba(0, 0, 0, 0.8);
+}
+
+/* Cool atmospheric blend overlay */
+.portrait-ring::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: linear-gradient(155deg, rgba(56, 189, 248, 0.16) 0%, rgba(10, 16, 31, 0.12) 100%);
+  mix-blend-mode: multiply;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* Soft radial midnight vignette that melts bright studio edges into the dark card */
+.portrait-ring::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 42%, transparent 46%, rgba(7, 13, 27, 0.52) 74%, rgba(5, 9, 20, 0.92) 100%);
+  z-index: 3;
+  pointer-events: none;
 }
 
 .portrait-img {
+  display: block;
   width: 100%;
   height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 50%;
   object-fit: cover;
-  object-position: center top;
+  object-position: center 20%;
+  filter: brightness(0.88) contrast(1.08) saturate(0.88);
 }
 
 .portrait-caption {
-  padding: 12px 4px 2px;
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 3px;
 }
 
 .caption-primary {
   font-family: var(--font-body);
-  font-size: 0.84rem;
+  font-size: 0.9rem;
   font-weight: 600;
   color: var(--ink-primary);
 }
 
 .caption-sub {
   font-family: var(--font-mono);
-  font-size: 0.65rem;
-  color: var(--ink-muted);
+  font-size: 0.64rem;
+  color: var(--accent-cyan);
+  letter-spacing: 0.04em;
+}
+
+.portrait-meta-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  text-align: left;
+}
+
+.portrait-meta-list > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.portrait-meta-list span {
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.12em;
+  color: var(--ink-subtle);
+}
+
+.portrait-meta-list strong {
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--ink-primary);
 }
 
 .hero-subbar {
@@ -944,20 +1016,30 @@ kbd {
 
 .proof-thumb img {
   width: 100%;
-  aspect-ratio: 16 / 10;
+  height: 156px;
   object-fit: cover;
   object-position: center;
-  transition: transform 300ms var(--ease-out);
+  filter: brightness(0.92) contrast(1.03);
+  transition: transform 300ms var(--ease-out), filter 220ms ease;
 }
 
-.proof-thumb:hover img { transform: scale(1.03); }
+.proof-gallery-2 .proof-thumb img {
+  height: 184px;
+}
+
+.proof-thumb:hover img {
+  transform: scale(1.02);
+  filter: brightness(1) contrast(1.02);
+}
 
 .proof-label {
+  position: relative;
+  z-index: 2;
   padding: 8px 11px;
   font-family: var(--font-mono);
   font-size: 0.65rem;
   color: var(--ink-body);
-  background: rgba(8, 14, 27, 0.94);
+  background: rgba(8, 14, 27, 0.96);
   border-top: 1px solid var(--line-soft);
 }
 
@@ -997,10 +1079,21 @@ kbd {
 
 .project-art {
   position: relative;
-  aspect-ratio: 16 / 10;
+  height: 248px;
   background: #080f1e;
   border-bottom: 1px solid var(--line);
   overflow: hidden;
+}
+
+/* Soft bottom vignette blends bright app screenshots smoothly into the dark card body */
+.project-art::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 56px;
+  background: linear-gradient(180deg, transparent 0%, rgba(10, 16, 31, 0.82) 100%);
+  pointer-events: none;
+  z-index: 2;
 }
 
 .project-shot {
@@ -1008,10 +1101,14 @@ kbd {
   height: 100%;
   object-fit: cover;
   object-position: top left;
-  transition: transform 360ms var(--ease-out);
+  filter: brightness(0.93) contrast(1.03);
+  transition: transform 360ms var(--ease-out), filter 220ms ease;
 }
 
-.project-card.is-clickable:hover .project-shot { transform: scale(1.025); }
+.project-card.is-clickable:hover .project-shot {
+  transform: scale(1.02);
+  filter: brightness(0.99) contrast(1.02);
+}
 
 .art-badge {
   position: absolute;
@@ -1200,24 +1297,40 @@ kbd {
    ========================================================================== */
 .about-layout {
   display: grid;
-  grid-template-columns: 310px minmax(0, 1fr);
+  grid-template-columns: 300px minmax(0, 1fr);
   gap: 28px;
   align-items: start;
 }
 
 .about-portrait-panel {
-  padding: 16px;
+  padding: 22px 22px 18px;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
 }
 
-.about-photo-wrap {
-  border-radius: 8px;
+.about-identity-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.about-avatar-ring {
+  position: relative;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  padding: 2.5px;
+  background: linear-gradient(145deg, rgba(56, 189, 248, 0.5), rgba(45, 212, 191, 0.18));
   overflow: hidden;
-  aspect-ratio: 1 / 1;
-  background: #0d1526;
-  border: 1px solid var(--line-soft);
+  flex-shrink: 0;
+}
+
+.about-identity-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
 }
 
 .specs-list {
@@ -1510,6 +1623,8 @@ a.channel-val:hover { color: var(--accent-cyan); }
 .modal-code-panel pre { padding: 11px 14px; overflow-x: auto; line-height: 1.75; color: #c5d4e6; }
 .modal-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
 
+.lightbox-overlay { z-index: 265; }
+
 /* Verification Lightbox Modal */
 .lightbox-dialog {
   width: min(920px, 100%);
@@ -1544,6 +1659,14 @@ a.channel-val:hover { color: var(--accent-cyan); }
   max-height: 66vh;
   width: auto;
   object-fit: contain;
+}
+
+.lightbox-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
 }
 
 .lightbox-caption {
@@ -1586,8 +1709,8 @@ a.channel-val:hover { color: var(--accent-cyan); }
 
   .hero-viewport { padding: 84px 20px 24px; }
   .hero-frame { padding: 28px 26px; }
-  .hero-split { grid-template-columns: 1fr; gap: 32px; }
-  .hero-portrait-card { max-width: 280px; }
+  .hero-split { grid-template-columns: 1fr; gap: 28px; }
+  .hero-portrait-card { justify-self: start; max-width: 280px; }
 
   .cph-lede { text-align: left; max-width: 100%; }
   .approach-grid,

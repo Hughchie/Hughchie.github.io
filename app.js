@@ -7,12 +7,11 @@
   'use strict';
 
   const TABS = [
-    { id: 'overview', num: '01', label: 'Intro', meta: 'Hero, Toolkit & Highlights' },
+    { id: 'about', num: '01', label: 'About', meta: 'Hero, Story, Principles & Highlights' },
     { id: 'experience', num: '02', label: 'Experience', meta: 'BU CpE & Accelerate Internship' },
     { id: 'projects', num: '03', label: 'Projects', meta: 'CoWorkOS & Mayon Radar Watch' },
     { id: 'credentials', num: '04', label: 'Credentials', meta: 'Bicol Univ., Honors, Certs & Skills' },
-    { id: 'about', num: '05', label: 'About', meta: 'Narrative & Working Principles' },
-    { id: 'contact', num: '06', label: 'Contact', meta: 'Email, LinkedIn, GitHub & CV' }
+    { id: 'contact', num: '05', label: 'Contact', meta: 'Email, LinkedIn, GitHub & CV' }
   ];
 
   const PROJECT_STUDIES = {
@@ -273,7 +272,7 @@
   /* ------------------------------------------------------------------------
      2. 6-TAB CONTROLLER
   ------------------------------------------------------------------------ */
-  let activeTabId = 'overview';
+  let activeTabId = 'about';
 
   const primaryTabsNav = document.getElementById('primary-tabs');
   const tabPill = document.getElementById('tab-pill-indicator');
@@ -354,7 +353,7 @@
     }, { passive: true });
 
     const hash = window.location.hash.replace('#', '');
-    const initialTab = TABS.some((t) => t.id === hash) ? hash : 'overview';
+    const initialTab = TABS.some((t) => t.id === hash) ? hash : 'about';
     switchTab(initialTab, { updateHash: false, scrollTop: false });
 
     if (document.fonts && document.fonts.ready) {
@@ -566,13 +565,15 @@
   const lightboxImg = document.getElementById('lightbox-img');
   const lightboxTitle = document.getElementById('lightbox-title');
   const lightboxCaption = document.getElementById('lightbox-caption');
+  const lightboxOpenRaw = document.getElementById('lightbox-open-raw');
 
   function openLightbox(src, title, caption) {
-    if (!lightboxModal || !lightboxImg) return;
+    if (!lightboxModal || !lightboxImg || !src) return;
     lightboxImg.src = src;
     lightboxImg.alt = title || 'Verified proof preview';
     if (lightboxTitle) lightboxTitle.textContent = title || 'Visual Proof';
     if (lightboxCaption) lightboxCaption.textContent = caption || '';
+    if (lightboxOpenRaw) lightboxOpenRaw.href = src;
     lightboxModal.classList.add('is-open');
     lightboxModal.setAttribute('aria-hidden', 'false');
   }
@@ -617,16 +618,22 @@
       }
     });
 
-    // Delegated lightbox triggers (works for both static thumbs and dynamically rendered modal images)
+    // Delegated lightbox triggers (handles static buttons, nested spans, and modal images)
     document.addEventListener('click', (e) => {
-      const trigger = e.target.closest('[data-lightbox-src]');
+      const target = e.target instanceof Element ? e.target : null;
+      const trigger = target?.closest('[data-lightbox-src]');
       if (!trigger) return;
+      e.preventDefault();
       e.stopPropagation();
       openLightbox(
         trigger.dataset.lightboxSrc,
         trigger.dataset.lightboxTitle,
         trigger.dataset.lightboxCaption
       );
+    });
+
+    lightboxImg?.addEventListener('error', () => {
+      showToast('Image not found — make sure assets/ is copied and pushed.');
     });
 
     document.getElementById('project-modal-close')?.addEventListener('click', closeProjectModal);

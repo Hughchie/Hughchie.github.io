@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23040710'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%2338BDF8' stroke-opacity='0.45' stroke-width='2'/%3E%3Ctext x='13' y='43' fill='%23E8EEF5' font-family='monospace' font-size='28' font-weight='600'%3Eha%3C/text%3E%3Crect x='46' y='43' width='8' height='3' fill='%2338BDF8'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <!-- Subtle Semi-Futuristic Atmospheric Telemetry Backdrop -->
@@ -32,15 +32,15 @@
   <!-- Minimal Architectural Top Bar + Centered Floating Pill Navigation -->
   <header class="site-header" id="site-header">
     <div class="header-shell">
-      <button type="button" class="brand-wordmark" data-tab-trigger="overview" aria-label="Go to Intro tab">
+      <button type="button" class="brand-wordmark" data-tab-trigger="about" aria-label="Go to About home page">
         <span class="wordmark-text">H<span class="wordmark-cursor">_</span>abante</span>
       </button>
 
-      <!-- Centered Floating Pill Navbar (6 Dedicated Pages + Download CV + Ctrl K) -->
+      <!-- Centered Floating Pill Navbar (5 Dedicated Pages + Download CV + Ctrl K) -->
       <nav class="floating-pill-nav" id="primary-tabs" role="tablist" aria-label="Portfolio Sections">
         <div class="tab-pill-indicator" id="tab-pill-indicator" aria-hidden="true"></div>
-        <button type="button" class="nav-pill-btn is-active" role="tab" aria-selected="true" aria-controls="panel-overview" id="tab-overview" data-tab="overview">
-          <span>Intro</span>
+        <button type="button" class="nav-pill-btn is-active" role="tab" aria-selected="true" aria-controls="panel-about" id="tab-about" data-tab="about">
+          <span>About</span>
         </button>
         <button type="button" class="nav-pill-btn" role="tab" aria-selected="false" aria-controls="panel-experience" id="tab-experience" data-tab="experience">
           <span>Experience</span>
@@ -50,9 +50,6 @@
         </button>
         <button type="button" class="nav-pill-btn" role="tab" aria-selected="false" aria-controls="panel-credentials" id="tab-credentials" data-tab="credentials">
           <span>Credentials</span>
-        </button>
-        <button type="button" class="nav-pill-btn" role="tab" aria-selected="false" aria-controls="panel-about" id="tab-about" data-tab="about">
-          <span>About</span>
         </button>
         <button type="button" class="nav-pill-btn" role="tab" aria-selected="false" aria-controls="panel-contact" id="tab-contact" data-tab="contact">
           <span>Contact</span>
@@ -113,8 +110,8 @@
         </button>
       </div>
       <div class="mobile-nav-list">
-        <button type="button" class="mobile-nav-item is-active" data-tab-trigger="overview">
-          <span class="row-idx">01</span><span>Intro</span><span class="mobile-nav-meta">Home</span>
+        <button type="button" class="mobile-nav-item is-active" data-tab-trigger="about">
+          <span class="row-idx">01</span><span>About</span><span class="mobile-nav-meta">Profile</span>
         </button>
         <button type="button" class="mobile-nav-item" data-tab-trigger="experience">
           <span class="row-idx">02</span><span>Experience</span><span class="mobile-nav-meta">2 Roles</span>
@@ -125,11 +122,8 @@
         <button type="button" class="mobile-nav-item" data-tab-trigger="credentials">
           <span class="row-idx">04</span><span>Credentials</span><span class="mobile-nav-meta">BU · Skills</span>
         </button>
-        <button type="button" class="mobile-nav-item" data-tab-trigger="about">
-          <span class="row-idx">05</span><span>About</span><span class="mobile-nav-meta">Profile</span>
-        </button>
         <button type="button" class="mobile-nav-item" data-tab-trigger="contact">
-          <span class="row-idx">06</span><span>Contact</span><span class="mobile-nav-meta">Channels</span>
+          <span class="row-idx">05</span><span>Contact</span><span class="mobile-nav-meta">Channels</span>
         </button>
       </div>
       <div class="mobile-drawer-footer">
@@ -138,15 +132,15 @@
     </aside>
   </div>
 
-  <!-- Main 6-Tab Editorial Stage -->
+  <!-- Main 5-Tab Editorial Stage -->
   <main class="stage-main" id="stage-main">
 
     <!-- ====================================================================
-         TAB 01 // INTRO (DECLUTTERED EDITORIAL HERO + APPROACH + HIGHLIGHTS)
+         TAB 01 // ABOUT (UNIFIED HOME + STORY + PRINCIPLES + HIGHLIGHTS)
     ==================================================================== -->
-    <section class="tab-panel is-active" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview" data-panel="overview">
+    <section class="tab-panel is-active" id="panel-about" role="tabpanel" aria-labelledby="tab-about" data-panel="about">
 
-      <!-- Clean, Focused Hero with Real Portrait (Zero Corner Clutter) -->
+      <!-- Clean, Focused Hero with Compact Harmonized Portrait Dossier -->
       <div class="hero-viewport">
         <div class="hero-frame">
           <span class="frame-corner fc-tl" aria-hidden="true"></span>
@@ -176,30 +170,36 @@
               </div>
             </div>
 
-            <!-- Real Personal Portrait Card -->
+            <!-- Compact Harmonized Portrait Dossier Card -->
             <figure class="hero-portrait-card">
-              <div class="portrait-frame">
-                <img src="assets/portrait.jpg" alt="Hugh Benedict Abante portrait" class="portrait-img" />
+              <div class="portrait-ring">
+                <img src="assets/portrait.jpg" alt="Hugh Benedict Abante portrait" width="112" height="112" class="portrait-img" />
               </div>
               <figcaption class="portrait-caption">
                 <span class="caption-primary">Hugh Benedict Abante</span>
-                <span class="caption-sub">SM Foundation Scholar · Academic Director, BU CpE</span>
+                <span class="caption-sub">He / Him · Class of 2028</span>
               </figcaption>
+              <div class="portrait-meta-list">
+                <div><span>UNIVERSITY</span><strong>Bicol University</strong></div>
+                <div><span>SCHOLARSHIP</span><strong>SM Foundation</strong></div>
+                <div><span>LEADERSHIP</span><strong>Academic Director</strong></div>
+                <div><span>LOCATION</span><strong>Naga, Bicol, PH</strong></div>
+              </div>
             </figure>
           </div>
         </div>
 
         <div class="hero-subbar section-rail">
-          <span class="subbar-meta">NAGA, BICOL, PH · BS CpE 2024–2028</span>
-          <a href="#overview-approach" class="subbar-scroll">SCROLL TO EXPLORE ↓</a>
+          <span class="subbar-meta">BICOL UNIVERSITY · BS CpE 2024–2028</span>
+          <a href="#about-story" class="subbar-scroll">SCROLL TO EXPLORE ↓</a>
           <span class="subbar-meta subbar-right">JAVA · PYTHON · SQL</span>
         </div>
       </div>
 
-      <!-- 01 / THE APPROACH + CORE TOOLKIT -->
-      <div class="editorial-section section-rail" id="overview-approach">
+      <!-- 01 / BACKGROUND & CORE TOOLKIT -->
+      <div class="editorial-section section-rail" id="about-story">
         <div class="section-index-bar">
-          <span class="eyebrow">01 / FOCUS &amp; TOOLKIT</span>
+          <span class="eyebrow">01 / BACKGROUND &amp; TOOLKIT</span>
           <span class="index-plus" aria-hidden="true">+</span>
         </div>
 
@@ -212,22 +212,20 @@
           </div>
 
           <div class="approach-right">
-            <p class="prose">
-              I'm Hugh, a BS Computer Engineering student at <strong>Bicol University</strong> and <strong>SM Foundation College Scholar</strong> building structured applications in <strong>Java</strong> and <strong>Python</strong>. From engineering shared JDBC/SQL foundations as an internship project lead to coordinating 40 peers for CpE Challenge 2026, I focus on clear architecture and dependable execution.
+            <p class="prose-lead">
+              Computer Engineering student at <strong>Bicol University</strong> building practical applications in <strong>Java</strong> and <strong>Python</strong>.
             </p>
             <p class="prose">
-              Backed by <strong>360 hours of TESDA TWSP Java NC III training</strong>, <strong>120 hours of Supervised Industry Learning</strong>, and a Cisco Python certification, I am focused on software engineering and Python developer opportunities.
+              During my internship at <strong>Accelerate Integrated Solutions Inc.</strong>, I led a team of 4 interns in developing a Java Swing desktop application for co-working space bookings and Wi-Fi access management. I built its staff login and RBAC layer, <code class="mono-inline">CardLayout</code> navigation, and shared JDBC/SQL database foundations, and integrated every teammate's module into the final build.
+            </p>
+            <p class="prose">
+              I am an <strong>SM Foundation College Scholar</strong>, completed <strong>360 hours of TESDA-scholarship training in Programming (Java) NC III</strong> plus <strong>120 hours of Supervised Industry Learning</strong>, and hold a <strong>Cisco Python Essentials 1</strong> certificate. As <strong>Academic Director of the BU Institute of Computer Engineers</strong>, I lead academic programs and served as Event Head for <strong>CpE Challenge 2026</strong>.
             </p>
 
             <div class="inline-code-sig" aria-label="Personal engineering motto">
               <span class="code-comment">// core workflow</span>
               <code><span class="code-kw">while</span> (learning) { design(); build(); integrate(); }</code>
             </div>
-
-            <button type="button" class="text-arrow-link" data-tab-trigger="about">
-              <span>Read my full story</span>
-              <span class="arrow-ne" aria-hidden="true">↗</span>
-            </button>
           </div>
         </div>
 
@@ -246,11 +244,37 @@
         </div>
       </div>
 
-      <!-- 02 / HIGHLIGHTS (Dedicated Screen Time for Core Pillars) -->
+      <!-- 02 / HOW I WORK -->
+      <div class="editorial-section section-rail">
+        <div class="section-index-bar">
+          <span class="eyebrow">02 / HOW I WORK</span>
+          <span class="index-plus" aria-hidden="true">+</span>
+        </div>
+
+        <div class="principles-list">
+          <div class="principle-row">
+            <span class="row-num">01</span>
+            <h3 class="principle-title">Foundations first.</h3>
+            <p class="prose-sm">Clean authentication, shared JDBC/SQL layers, and modular CardLayout architecture let every teammate build faster without fighting integration.</p>
+          </div>
+          <div class="principle-row">
+            <span class="row-num">02</span>
+            <h3 class="principle-title">Lead with clarity.</h3>
+            <p class="prose-sm">Whether guiding 4 software interns or coordinating 40 facilitators and participants at CpE Challenge 2026, clear ownership keeps teams aligned.</p>
+          </div>
+          <div class="principle-row">
+            <span class="row-num">03</span>
+            <h3 class="principle-title">Build for real users.</h3>
+            <p class="prose-sm">Software matters most when staff, students, or local communities can navigate it effortlessly and trust the data in front of them.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 03 / PORTFOLIO HIGHLIGHTS -->
       <div class="editorial-section section-rail">
         <div class="section-head-split">
           <div>
-            <span class="eyebrow">02 / PORTFOLIO HIGHLIGHTS</span>
+            <span class="eyebrow">03 / PORTFOLIO HIGHLIGHTS</span>
             <h2 class="display-h2">Verified track record<span class="accent-dot">.</span></h2>
           </div>
           <button type="button" class="text-arrow-link" data-tab-trigger="credentials">
@@ -394,7 +418,6 @@
               <li>Served as <strong>Event Head for CpE Challenge 2026 (Breadboarding Competition)</strong>, designing technical mechanics and coordinating <strong>40 facilitators and participants</strong> on-site.</li>
             </ul>
 
-            <!-- Verified Event Photo Gallery (3 Borderless Curated Photos) -->
             <div class="proof-block">
               <span class="eyebrow">EVENT &amp; LEADERSHIP PROOF (CLICK TO ENLARGE)</span>
               <div class="proof-gallery-3">
@@ -463,7 +486,6 @@
               <li>Delegated modules across teammates, owned final end-to-end integration of all 4 UI panels, and presented the completed system to <strong>Accelerate Integrated Solutions</strong>.</li>
             </ul>
 
-            <!-- Verified Work Sample + SIL Certificate Proof -->
             <div class="proof-block">
               <span class="eyebrow">WORK SAMPLE &amp; INTERNSHIP VERIFICATION</span>
               <div class="proof-gallery-2">
@@ -495,7 +517,7 @@
     </section>
 
     <!-- ====================================================================
-         TAB 03 // PROJECTS (NO FILTER NOISE + REAL SCREENSHOTS + FULL CARD CLICK)
+         TAB 03 // PROJECTS (REAL SCREENSHOTS + FULL-CARD CLICK)
     ==================================================================== -->
     <section class="tab-panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects" data-panel="projects">
       <div class="subpage-shell section-rail">
@@ -512,7 +534,7 @@
         </div>
 
         <div class="projects-grid">
-          <!-- Project 1: CoWorkOS (Primary Java/SQL Core Skill Showcase) -->
+          <!-- Project 1: CoWorkOS -->
           <article class="tonal-card project-card is-clickable reveal-item" role="button" tabindex="0" data-project-modal="cowork" aria-label="Open CoWorkOS full case study">
             <div class="project-art">
               <img src="assets/cowork-rooms.png" alt="CoWorkOS Room Management Java Swing desktop application screenshot" class="project-shot" />
@@ -595,7 +617,7 @@
     </section>
 
     <!-- ====================================================================
-         TAB 04 // CREDENTIALS (STREAMLINED HIERARCHY + VERIFICATION MODALS)
+         TAB 04 // CREDENTIALS & SKILLS (STREAMLINED + VERIFIED PROOF LIGHTBOX)
     ==================================================================== -->
     <section class="tab-panel" id="panel-credentials" role="tabpanel" aria-labelledby="tab-credentials" data-panel="credentials">
       <div class="subpage-shell section-rail">
@@ -615,7 +637,7 @@
         </div>
 
         <div class="credentials-flow">
-          <!-- 1. Education (Compact, Cleanly Visible Above the Fold) -->
+          <!-- 1. Education -->
           <section class="cred-section" id="cred-education">
             <article class="tonal-card edu-card reveal-item">
               <div class="edu-top">
@@ -654,7 +676,7 @@
             </article>
           </section>
 
-          <!-- 2. Honors & Scholarships (2-Column Balanced Grid with Verification Lightbox) -->
+          <!-- 2. Honors & Scholarships -->
           <section class="cred-section" id="cred-honors">
             <div class="cred-subhead">
               <span class="eyebrow">HONORS &amp; SCHOLARSHIPS</span>
@@ -702,7 +724,7 @@
             </div>
           </section>
 
-          <!-- 3. Certifications (3-Column Balanced Grid with Verification Modals / Credly) -->
+          <!-- 3. Certifications -->
           <section class="cred-section" id="cred-certs">
             <div class="cred-subhead">
               <span class="eyebrow">LICENSES &amp; CERTIFICATIONS</span>
@@ -766,7 +788,7 @@
             </div>
           </section>
 
-          <!-- 4. Core Skills Matrix (7 Verified Skills) -->
+          <!-- 4. Core Skills Matrix -->
           <section class="cred-section" id="cred-skills">
             <div class="cred-subhead">
               <span class="eyebrow">CORE SKILLS MATRIX</span>
@@ -836,95 +858,13 @@
     </section>
 
     <!-- ====================================================================
-         TAB 05 // ABOUT (CLEANLY SEPARATED FROM CONTACT — SINGLE COHESIVE BIO)
-    ==================================================================== -->
-    <section class="tab-panel" id="panel-about" role="tabpanel" aria-labelledby="tab-about" data-panel="about">
-      <div class="subpage-shell section-rail">
-        <div class="compact-page-header">
-          <div class="cph-left">
-            <span class="eyebrow">05 / ABOUT</span>
-            <h1 class="display-compact">
-              Practical builder. <span class="display-dim">Grounded leadership<span class="accent-dot">.</span></span>
-            </h1>
-          </div>
-          <p class="cph-lede">
-            Background, engineering focus, and working principles.
-          </p>
-        </div>
-
-        <div class="about-layout">
-          <!-- Left: Real Portrait + Quick Facts -->
-          <aside class="tonal-card about-portrait-panel reveal-item">
-            <div class="about-photo-wrap">
-              <img src="assets/portrait.jpg" alt="Hugh Benedict Abante" class="portrait-img" />
-            </div>
-            <dl class="specs-list">
-              <div><dt>Pronouns</dt><dd>He / Him</dd></div>
-              <div><dt>Location</dt><dd>Naga, Bicol Region, Philippines</dd></div>
-              <div><dt>Education</dt><dd>Bicol University · BS CpE (2024–2028)</dd></div>
-              <div><dt>Scholarship</dt><dd>SM Foundation College Scholar · TESDA TWSP</dd></div>
-              <div><dt>Leadership</dt><dd>Academic Director, BU Institute of CpE</dd></div>
-            </dl>
-          </aside>
-
-          <!-- Right: Single Cohesive Narrative + Working Principles -->
-          <div class="about-narrative-col">
-            <article class="tonal-card bio-card reveal-item">
-              <span class="eyebrow eyebrow-cyan">PROFILE NARRATIVE</span>
-              <p class="prose-lead">
-                Computer Engineering student at <strong>Bicol University</strong> building practical software in <strong>Java</strong> and <strong>Python</strong>.
-              </p>
-              <p class="prose">
-                During my internship at <strong>Accelerate Integrated Solutions Inc.</strong>, I led a team of 4 in developing a Java Swing desktop application for co-working space bookings and Wi-Fi access management. I built its staff login and RBAC layer, <code class="mono-inline">CardLayout</code> navigation, and shared JDBC/SQL database foundations, and integrated every teammate's module into the finished system.
-              </p>
-              <p class="prose">
-                I am an <strong>SM Foundation College Scholar</strong>, completed <strong>360 hours of TESDA-scholarship training in Programming (Java) NC III</strong> plus <strong>120 hours of Supervised Industry Learning</strong>, and hold a <strong>Cisco Python Essentials 1</strong> certificate. As <strong>Academic Director of the BU Institute of Computer Engineers</strong>, I lead academic programs and served as Event Head for <strong>CpE Challenge 2026</strong>.
-              </p>
-              <div class="about-cta-foot">
-                <button type="button" class="text-arrow-link link-cyan" data-tab-trigger="contact">
-                  <span>Want to reach out? Go to Contact</span>
-                  <span class="arrow-ne" aria-hidden="true">↗</span>
-                </button>
-              </div>
-            </article>
-
-            <!-- Working Principles -->
-            <div class="principles-compact">
-              <div class="cred-subhead">
-                <span class="eyebrow">HOW I WORK</span>
-                <span class="cred-count">3 principles</span>
-              </div>
-              <div class="principles-list">
-                <div class="principle-row">
-                  <span class="row-num">01</span>
-                  <h3 class="principle-title">Foundations first.</h3>
-                  <p class="prose-sm">Clean auth, shared JDBC/SQL layers, and modular CardLayout architecture let every teammate build faster without fighting integration.</p>
-                </div>
-                <div class="principle-row">
-                  <span class="row-num">02</span>
-                  <h3 class="principle-title">Lead with clarity.</h3>
-                  <p class="prose-sm">Whether guiding 4 software interns or coordinating 40 facilitators and participants at CpE Challenge 2026, clear ownership keeps teams aligned.</p>
-                </div>
-                <div class="principle-row">
-                  <span class="row-num">03</span>
-                  <h3 class="principle-title">Build for real users.</h3>
-                  <p class="prose-sm">Software matters most when staff, students, or local communities can navigate it effortlessly and trust the data in front of them.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         TAB 06 // CONTACT (DEDICATED SINGLE HOME FOR ALL CONTACT CHANNELS)
+         TAB 05 // CONTACT (DEDICATED SINGLE HOME FOR ALL CONTACT CHANNELS)
     ==================================================================== -->
     <section class="tab-panel" id="panel-contact" role="tabpanel" aria-labelledby="tab-contact" data-panel="contact">
       <div class="subpage-shell section-rail">
         <div class="compact-page-header">
           <div class="cph-left">
-            <span class="eyebrow">06 / CONTACT</span>
+            <span class="eyebrow">05 / CONTACT</span>
             <h1 class="display-compact">
               Get in touch. <span class="display-dim">Open to opportunities<span class="accent-dot">.</span></span>
             </h1>
@@ -1014,11 +954,11 @@
 
   </main>
 
-  <!-- Clean, Non-Redundant Minimal Footer (Zero Duplicated Social/Contact Lists) -->
+  <!-- Clean, Non-Redundant Minimal Footer -->
   <footer class="site-footer">
     <div class="section-rail footer-minimal">
       <div class="footer-left">
-        <button type="button" class="brand-wordmark" data-tab-trigger="overview" aria-label="Back to Intro">
+        <button type="button" class="brand-wordmark" data-tab-trigger="about" aria-label="Back to About">
           <span class="wordmark-text">H<span class="wordmark-cursor">_</span>abante</span>
         </button>
         <span class="footer-copy">© 2026 Hugh Benedict Abante · Bicol University BS CpE</span>
@@ -1062,7 +1002,7 @@
   </div>
 
   <!-- Photo & Certificate Verification Lightbox Modal -->
-  <div class="modal-overlay" id="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+  <div class="modal-overlay lightbox-overlay" id="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
     <div class="tonal-card lightbox-dialog">
       <div class="project-dialog-header">
         <div>
@@ -1078,13 +1018,16 @@
       <div class="lightbox-img-wrap">
         <img id="lightbox-img" src="" alt="" />
       </div>
-      <p id="lightbox-caption" class="lightbox-caption"></p>
+      <div class="lightbox-footer">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+        <a id="lightbox-open-raw" href="#" target="_blank" rel="noopener noreferrer" class="text-arrow-link link-cyan">Open full image ↗</a>
+      </div>
     </div>
   </div>
 
   <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
