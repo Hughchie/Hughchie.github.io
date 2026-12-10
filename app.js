@@ -11,7 +11,7 @@
     { id: 'experience', num: '02', label: 'Experience', meta: 'BU CpE & Accelerate Internship' },
     { id: 'projects', num: '03', label: 'Projects', meta: 'CoWorkOS & Mayon Radar Watch' },
     { id: 'credentials', num: '04', label: 'Credentials', meta: 'Bicol Univ., Honors & Skills' },
-    { id: 'contact', num: '05', label: 'Contact', meta: 'Email, LinkedIn, GitHub & CV' }
+    { id: 'contact', num: '05', label: 'Contact', meta: 'Email, LinkedIn, GitHub & Resume' }
   ];
 
   const PROJECT_STUDIES = {
@@ -386,14 +386,14 @@
   /* ------------------------------------------------------------------------
      4. DIRECT PDF DOWNLOAD HELPER (FOR CTRL+K)
   ------------------------------------------------------------------------ */
-  function downloadCVFile() {
+  function downloadResumeFile() {
     const link = document.createElement('a');
-    link.href = 'Hugh_Benedict_Abante_CV.pdf';
-    link.download = 'Hugh_Benedict_Abante_CV.pdf';
+    link.href = 'Hugh_Benedict_Abante_Resume.pdf';
+    link.download = 'Hugh_Benedict_Abante_Resume.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
-    showToast('Downloading Hugh_Benedict_Abante_CV.pdf...');
+    showToast('Downloading Hugh_Benedict_Abante_Resume.pdf...');
   }
 
   /* ------------------------------------------------------------------------
@@ -413,10 +413,10 @@
     })),
     {
       tag: 'PDF',
-      label: 'Download CV (PDF)',
-      hint: 'Hugh_Benedict_Abante_CV.pdf',
-      keywords: 'download cv pdf resume save file',
-      action: downloadCVFile
+      label: 'Download Resume (PDF)',
+      hint: 'Hugh_Benedict_Abante_Resume.pdf',
+      keywords: 'download resume pdf cv save file',
+      action: downloadResumeFile
     },
     {
       tag: 'CASE',

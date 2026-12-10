@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23040710'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%2338BDF8' stroke-opacity='0.45' stroke-width='2'/%3E%3Ctext x='13' y='43' fill='%23E8EEF5' font-family='monospace' font-size='28' font-weight='600'%3Eha%3C/text%3E%3Crect x='46' y='43' width='8' height='3' fill='%2338BDF8'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=6" />
+  <link rel="stylesheet" href="styles.css?v=7" />
 </head>
 <body>
   <!-- Subtle Semi-Futuristic Atmospheric Telemetry Backdrop -->
@@ -36,7 +36,7 @@
         <span class="wordmark-text">H<span class="wordmark-cursor">_</span>abante</span>
       </button>
 
-      <!-- Centered Floating Pill Navbar (5 Dedicated Pages + Download CV + Ctrl K) -->
+      <!-- Centered Floating Pill Navbar (5 Dedicated Pages + Download Resume + Ctrl K) -->
       <nav class="floating-pill-nav" id="primary-tabs" role="tablist" aria-label="Portfolio Sections">
         <div class="tab-pill-indicator" id="tab-pill-indicator" aria-hidden="true"></div>
         <button type="button" class="nav-pill-btn is-active" role="tab" aria-selected="true" aria-controls="panel-about" id="tab-about" data-tab="about">
@@ -57,11 +57,11 @@
 
         <span class="nav-divider" aria-hidden="true"></span>
 
-        <a href="Hugh_Benedict_Abante_CV.pdf" download="Hugh_Benedict_Abante_CV.pdf" class="nav-util-btn" title="Download CV (PDF)">
+        <a href="Hugh_Benedict_Abante_Resume.pdf" download="Hugh_Benedict_Abante_Resume.pdf" class="nav-util-btn" title="Download Resume (PDF)">
           <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
             <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
-          <span>Download CV</span>
+          <span>Download Resume</span>
         </a>
         <button type="button" class="nav-util-btn nav-kbd-btn" id="cmd-open-btn" aria-label="Open quick jump menu" title="Quick Jump (Ctrl+K)">
           <kbd>Ctrl K</kbd>
@@ -77,7 +77,7 @@
         </button>
 
         <div class="mobile-header-actions">
-          <a href="Hugh_Benedict_Abante_CV.pdf" download="Hugh_Benedict_Abante_CV.pdf" class="mobile-icon-btn" aria-label="Download CV (PDF)" title="Download CV (PDF)">
+          <a href="Hugh_Benedict_Abante_Resume.pdf" download="Hugh_Benedict_Abante_Resume.pdf" class="mobile-icon-btn" aria-label="Download Resume (PDF)" title="Download Resume (PDF)">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
               <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
@@ -127,7 +127,7 @@
         </button>
       </div>
       <div class="mobile-drawer-footer">
-        <a href="Hugh_Benedict_Abante_CV.pdf" download="Hugh_Benedict_Abante_CV.pdf" class="btn-cyan btn-full">Download CV (PDF) ↓</a>
+        <a href="Hugh_Benedict_Abante_Resume.pdf" download="Hugh_Benedict_Abante_Resume.pdf" class="btn-cyan btn-full">Download Resume (PDF) ↓</a>
       </div>
     </aside>
   </div>
@@ -163,8 +163,8 @@
                   <span>Explore projects</span>
                   <span class="arrow-ne" aria-hidden="true">↗</span>
                 </button>
-                <a href="Hugh_Benedict_Abante_CV.pdf" download="Hugh_Benedict_Abante_CV.pdf" class="btn-ghost">
-                  <span>Download CV</span>
+                <a href="Hugh_Benedict_Abante_Resume.pdf" download="Hugh_Benedict_Abante_Resume.pdf" class="btn-ghost">
+                  <span>Download Resume</span>
                   <span aria-hidden="true">↓</span>
                 </a>
               </div>
@@ -812,10 +812,10 @@
 
               <div class="cv-download-box">
                 <div>
-                  <span class="eyebrow eyebrow-cyan">CURRICULUM VITAE</span>
-                  <p class="prose-sm">One-page A4 resume covering education, internship leadership, projects, honors, and core skills.</p>
+                  <span class="eyebrow eyebrow-cyan">RESUME</span>
+                  <p class="prose-sm">One-page A4 resume covering education, internship leadership, projects, honors, and technical skills.</p>
                 </div>
-                <a href="Hugh_Benedict_Abante_CV.pdf" download="Hugh_Benedict_Abante_CV.pdf" class="btn-cyan btn-sm">Download CV ↓</a>
+                <a href="Hugh_Benedict_Abante_Resume.pdf" download="Hugh_Benedict_Abante_Resume.pdf" class="btn-cyan btn-sm">Download Resume ↓</a>
               </div>
             </article>
           </div>
@@ -879,7 +879,7 @@
     <div class="cmd-dialog">
       <div class="cmd-search-bar">
         <span class="term-prompt" aria-hidden="true">&gt;</span>
-        <input type="text" id="cmd-input" placeholder="Jump to any page, project, honor, or Download CV..." autocomplete="off" />
+        <input type="text" id="cmd-input" placeholder="Jump to any page, project, honor, or Download Resume..." autocomplete="off" />
         <kbd>ESC</kbd>
       </div>
       <div class="cmd-results" id="cmd-results"></div>
@@ -929,6 +929,6 @@
   <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=6"></script>
+  <script src="app.js?v=7"></script>
 </body>
 </html>
