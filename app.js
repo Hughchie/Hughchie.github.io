@@ -10,7 +10,7 @@
     { id: 'about', num: '01', label: 'About', meta: 'Hero, Story, Principles & Highlights' },
     { id: 'experience', num: '02', label: 'Experience', meta: 'BU CpE & Accelerate Internship' },
     { id: 'projects', num: '03', label: 'Projects', meta: 'CoWorkOS & Mayon Radar Watch' },
-    { id: 'credentials', num: '04', label: 'Credentials', meta: 'Bicol Univ., Honors & Skills' },
+    { id: 'credentials', num: '04', label: 'Credentials', meta: 'Bicol Univ., Honors, Certs & Skills' },
     { id: 'contact', num: '05', label: 'Contact', meta: 'Email, LinkedIn, GitHub & Resume' }
   ];
 
@@ -20,13 +20,13 @@
       title: 'Co-Working Space Booking & Wi-Fi Access Management System (CoWorkOS)',
       html: `
         <p>
-          Developed during my Full-Stack Developer Internship at
-          <strong>Accelerate Integrated Solutions Inc.</strong>, this desktop management console unifies client records,
-          room availability, bookings, temporary Wi-Fi access provisioning, and staff role-based access control over a shared SQL database layer.
+          Developed during my Full-Stack Developer Internship (120-hour Supervised Industry Learning) at
+          <strong>Accelerate Integrated Solutions Inc.</strong>, this Java Swing desktop console unifies client records,
+          room availability, bookings, temporary Wi-Fi access provisioning, and staff role-based access control over a shared SQL/JDBC database layer.
         </p>
         <div class="modal-shots-grid">
           <figure class="modal-shot-card">
-            <img src="assets/cowork-rooms.png" alt="CoWorkOS Room Management interface" data-lightbox-src="assets/cowork-rooms.png" data-lightbox-title="CoWorkOS — Room Management" data-lightbox-caption="Room records, availability status, and workspace management console." />
+            <img src="assets/cowork-rooms.png" alt="CoWorkOS Room Management interface" data-lightbox-src="assets/cowork-rooms.png" data-lightbox-title="CoWorkOS — Room Management" data-lightbox-caption="Room records, availability status, and workspace management built in Java Swing." />
             <figcaption>Room Management Console (click to enlarge)</figcaption>
           </figure>
           <figure class="modal-shot-card">
@@ -40,20 +40,25 @@
             <strong>Project Lead (4-Intern Team)</strong>
           </div>
           <div class="modal-spec-box">
-            <span class="eyebrow eyebrow-teal">CORE FOCUS</span>
-            <strong>Desktop UI · SQL · Auth &amp; RBAC · Integration</strong>
+            <span class="eyebrow eyebrow-teal">CORE STACK</span>
+            <strong>Java · Java Swing · CardLayout · JDBC · SQL</strong>
           </div>
         </div>
         <div class="modal-code-panel">
           <div class="modal-code-head">cowork_os / architecture foundations</div>
           <pre>1  AuthSession   -> Staff login, password validation &amp; role-based access guard
-2  SidebarRouter -> Modular navigation (Clients, Rooms, Bookings, Wi-Fi, Staff)
-3  DatabaseLayer -> Shared SQL connection pool integrated across all 4 modules</pre>
+2  CardLayout    -> Modular sidebar switching (Clients, Rooms, Bookings, Wi-Fi, Staff)
+3  DatabasePool  -> Shared JDBC / SQL connection layer integrated across all 4 modules</pre>
         </div>
         <ul class="editorial-bullets">
-          <li><strong>Foundations Owned:</strong> Engineered staff login/session management, modular sidebar navigation, shared <code class="mono-inline">SQL</code> database connectivity, and unified UI styling.</li>
+          <li><strong>Foundations Owned:</strong> Engineered staff login/session management, modular <code class="mono-inline">CardLayout</code> navigation, shared <code class="mono-inline">JDBC</code>/<code class="mono-inline">SQL</code> database connectivity, and unified UI styling.</li>
           <li><strong>Team Delivery:</strong> Delegated feature modules across 4 interns, handled end-to-end integration into one build, and presented the completed system to Accelerate Integrated Solutions.</li>
         </ul>
+        <div class="modal-actions">
+          <button type="button" class="btn-ghost" data-lightbox-src="assets/cert-accelerate-sil.jpg" data-lightbox-title="Accelerate Integrated Solutions — SIL Certificate (120 hrs)" data-lightbox-caption="Certificate of Enterprise Training Completion in Programming (Java) NC III, Aug 14, 2026.">
+            <span>View SIL Certificate (120 hrs) ↗</span>
+          </button>
+        </div>
       `
     },
     mayon: {
@@ -421,8 +426,8 @@
     {
       tag: 'CASE',
       label: 'CoWorkOS — Case Study & Screenshots',
-      hint: 'Desktop Console · SQL · RBAC',
-      keywords: 'cowork coworkos sql desktop rbac accelerate case study',
+      hint: 'Java Swing · JDBC · SQL',
+      keywords: 'cowork coworkos java swing jdbc sql accelerate case study',
       action: () => { switchTab('projects', { updateHash: true, scrollTop: true }); openProjectModal('cowork'); }
     },
     {
@@ -433,18 +438,25 @@
       action: () => { switchTab('projects', { updateHash: true, scrollTop: true }); openProjectModal('mayon'); }
     },
     {
+      tag: 'CERT',
+      label: 'View TESDA Java NC III Certificate (360 hrs)',
+      hint: 'Verification Proof',
+      keywords: 'tesda java nc iii certificate proof 360 hours',
+      action: () => openLightbox('assets/cert-tesda-java.jpg', 'TESDA Programming (Java) NC III — Certificate of Completion', '360-hour TESDA TWSP completion issued Sep 8, 2026 by NRG Info-Tech Institute Inc.')
+    },
+    {
+      tag: 'CERT',
+      label: 'View Accelerate SIL Certificate (120 hrs)',
+      hint: 'Internship Proof',
+      keywords: 'accelerate sil java internship certificate 120 hours proof',
+      action: () => openLightbox('assets/cert-accelerate-sil.jpg', 'Supervised Industry Learning — Programming (Java) NC III', '120 training hours completed Jul 22 – Aug 14, 2026 at Accelerate Integrated Solutions Inc.')
+    },
+    {
       tag: 'HON',
       label: 'View SM Foundation College Scholar Photo',
       hint: 'Academic Merit Scholarship',
       keywords: 'sm foundation scholar honor award photo',
       action: () => openLightbox('assets/honor-sm-scholar.jpg', 'SM Foundation College Scholar', 'Awarded for academic merit under the SM Foundation College Scholarship Program (Aug 2024).')
-    },
-    {
-      tag: 'HON',
-      label: 'View NASA Space Apps 2026 Award Slide',
-      hint: '2nd Runner Up · Legazpi City',
-      keywords: 'nasa space apps award slide 2nd runner up',
-      action: () => openLightbox('assets/honor-nasa-2nd.jpg', 'NASA Space Apps Challenge 2026 — 2nd Runner Up', 'Official award slide for Team Angkol Claude (Mayon Radar Watch), Legazpi City, Nov 14–15, 2026.')
     },
     {
       tag: 'MAIL',

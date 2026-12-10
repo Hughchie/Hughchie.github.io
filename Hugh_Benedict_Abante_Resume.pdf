@@ -18,81 +18,89 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Times-Italic /Encoding /WinAnsiEncoding >>
 endobj
 7 0 obj
-<< /Length 5120 >>
+<< /Length 5540 >>
 stream
 0 0 0 rg 0 0 0 RG
-BT /F2 16 Tf 185 798 Td (HUGH BENEDICT O. ABANTE) Tj ET
-BT /F1 9 Tf 175 783 Td (Pili, Camarines Sur, Philippines  |  abantehughcshsb@gmail.com) Tj ET
-BT /F1 9 Tf 117 771 Td (linkedin.com/in/hugh-benedict-abante-467487386  |  github.com/Hughchie  |  hughchie.github.io) Tj ET
+BT /F2 16 Tf 185 802 Td (HUGH BENEDICT O. ABANTE) Tj ET
+BT /F1 9 Tf 175 787 Td (Pili, Camarines Sur, Philippines  |  abantehughcshsb@gmail.com) Tj ET
+BT /F1 9 Tf 117 775 Td (linkedin.com/in/hugh-benedict-abante-467487386  |  github.com/Hughchie  |  hughchie.github.io) Tj ET
 
-BT /F2 10 Tf 36 746 Td (EDUCATION) Tj ET
-0.7 w 36 742 m 559 742 l S
-BT /F2 9.8 Tf 36 729 Td (Bicol University Polangui) Tj ET
-BT /F3 9.4 Tf 483 729 Td (Expected May 2028) Tj ET
-BT /F3 9.4 Tf 36 717 Td (Bachelor of Science in Computer Engineering \227 SM Foundation College Scholar) Tj ET
-BT /F1 9.2 Tf 36 705 Td (Relevant Coursework: Object-Oriented Design, SQL & Relational Databases, Computer Engineering Fundamentals.) Tj ET
+BT /F2 10 Tf 36 751 Td (EDUCATION) Tj ET
+0.7 w 36 747 m 559 747 l S
+BT /F2 9.8 Tf 36 734 Td (Bicol University Polangui) Tj ET
+BT /F3 9.4 Tf 483 734 Td (Expected May 2028) Tj ET
+BT /F3 9.4 Tf 36 722 Td (Bachelor of Science in Computer Engineering \227 SM Foundation College Scholar) Tj ET
+BT /F1 9.2 Tf 36 710 Td (Relevant Coursework: Java Programming & Object-Oriented Design, SQL & Relational Databases, CpE Fundamentals.) Tj ET
 
-BT /F2 10 Tf 36 681 Td (EXPERIENCE) Tj ET
-0.7 w 36 677 m 559 677 l S
-BT /F2 9.8 Tf 36 664 Td (Full-Stack Developer Intern) Tj ET
-BT /F3 9.4 Tf 501 664 Td (Jul \226 Sep 2026) Tj ET
-BT /F3 9.4 Tf 36 652 Td (Accelerate Integrated Solutions Inc. \227 Remote  |  Project Lead, Team of 4  |  SQL, Desktop UI, Auth & RBAC) Tj ET
-BT /F1 9.2 Tf 44 639 Td (\225) Tj 9 0 Td (Led a 4-intern team building the Co-Working Space Booking & Wi-Fi Access Management System \(CoWorkOS\),) Tj ET
-BT /F1 9.2 Tf 53 627.5 Td (a unified desktop console managing clients, rooms, bookings, and temporary Wi-Fi access.) Tj ET
-BT /F1 9.2 Tf 44 615 Td (\225) Tj 9 0 Td (Engineered core foundations including staff authentication, role-based access control \(RBAC\), modular sidebar) Tj ET
-BT /F1 9.2 Tf 53 603.5 Td (navigation, and a shared SQL database layer across all team modules.) Tj ET
-BT /F1 9.2 Tf 44 591 Td (\225) Tj 9 0 Td (Delegated feature modules across teammates, owned end-to-end integration of every panel into one unified) Tj ET
-BT /F1 9.2 Tf 53 579.5 Td (build, and presented the completed system to Accelerate Integrated Solutions leadership.) Tj ET
+BT /F2 10 Tf 36 687 Td (EXPERIENCE) Tj ET
+0.7 w 36 683 m 559 683 l S
+BT /F2 9.8 Tf 36 670 Td (Full-Stack Developer Intern) Tj ET
+BT /F3 9.4 Tf 501 670 Td (Jul \226 Sep 2026) Tj ET
+BT /F3 9.4 Tf 36 658 Td (Accelerate Integrated Solutions Inc. \227 Remote  |  Project Lead, Team of 4  |  Java, Java Swing, JDBC, SQL) Tj ET
+BT /F1 9.2 Tf 44 645 Td (\225) Tj 9 0 Td (Led a 4-intern team building the Co-Working Space Booking & Wi-Fi Access Management System \(CoWorkOS\),) Tj ET
+BT /F1 9.2 Tf 53 633.5 Td (a unified Java Swing desktop console managing clients, rooms, bookings, and temporary Wi-Fi access.) Tj ET
+BT /F1 9.2 Tf 44 621 Td (\225) Tj 9 0 Td (Engineered core foundations: staff login & role-based access control \(RBAC\), modular sidebar navigation via) Tj ET
+BT /F1 9.2 Tf 53 609.5 Td (CardLayout, shared JDBC/SQL database connectivity, and unified UI styling across all modules.) Tj ET
+BT /F1 9.2 Tf 44 597 Td (\225) Tj 9 0 Td (Delegated feature modules across teammates, owned end-to-end integration of every panel into one cohesive) Tj ET
+BT /F1 9.2 Tf 53 585.5 Td (build, and presented the finished system to Accelerate Integrated Solutions leadership.) Tj ET
 
-BT /F2 10 Tf 36 555 Td (PROJECTS) Tj ET
-0.7 w 36 551 m 559 551 l S
-BT /F2 9.8 Tf 36 538 Td (Co-Working Space Booking & Wi-Fi Access Management System \(CoWorkOS\)) Tj ET
-BT /F3 9.4 Tf 501 538 Td (Jul \226 Sep 2026) Tj ET
-BT /F3 9.4 Tf 36 526 Td (Project Lead \227 Team of 4  |  Desktop Management Console, SQL, Staff Auth & RBAC) Tj ET
-BT /F1 9.2 Tf 44 513 Td (\225) Tj 9 0 Td (Built an operational desktop console unifying client records, room availability and maintenance tracking,) Tj ET
-BT /F1 9.2 Tf 53 501.5 Td (workspace bookings, temporary Wi-Fi access provisioning, and staff account administration.) Tj ET
-BT /F1 9.2 Tf 44 489 Td (\225) Tj 9 0 Td (Implemented role-based staff account management with role assignment, status filtering, and last-login) Tj ET
-BT /F1 9.2 Tf 53 477.5 Td (tracking backed by a shared relational SQL database.) Tj ET
+BT /F2 10 Tf 36 562 Td (PROJECTS) Tj ET
+0.7 w 36 558 m 559 558 l S
+BT /F2 9.8 Tf 36 545 Td (Co-Working Space Booking & Wi-Fi Access Management System \(CoWorkOS\)) Tj ET
+BT /F3 9.4 Tf 501 545 Td (Jul \226 Sep 2026) Tj ET
+BT /F3 9.4 Tf 36 533 Td (Project Lead \227 Team of 4  |  Java, Java Swing, CardLayout, JDBC, SQL) Tj ET
+BT /F1 9.2 Tf 44 520 Td (\225) Tj 9 0 Td (Built an operational Java Swing desktop console unifying client records, room availability & maintenance) Tj ET
+BT /F1 9.2 Tf 53 508.5 Td (tracking, workspace bookings, temporary Wi-Fi access provisioning, and staff account administration.) Tj ET
+BT /F1 9.2 Tf 44 496 Td (\225) Tj 9 0 Td (Implemented role-based staff account management with role assignment, status filtering, and last-login) Tj ET
+BT /F1 9.2 Tf 53 484.5 Td (tracking backed by a shared relational SQL database via JDBC.) Tj ET
 
-BT /F2 9.8 Tf 36 458 Td (Mayon Radar Watch \227 NASA Space Apps Challenge 2026, Legazpi City) Tj ET
-BT /F3 9.4 Tf 522 458 Td (Nov 2026) Tj ET
-BT /F3 9.4 Tf 36 446 Td (Product Designer & UX Researcher \227 Team Angkol Claude  |  2D/3D Web Map, NISAR SAR Data) Tj ET
-BT /F1 9.2 Tf 44 433 Td (\225) Tj 9 0 Td (Contributed product design and UX research for a 4-person entry that won Challenge Winner \("Dancing with) Tj ET
-BT /F1 9.2 Tf 53 421.5 Td (the SARs"\), 2nd Runner Up, Best Local Disaster Insight, and NASA Space Apps Global Nominee \(2026\).) Tj ET
-BT /F1 9.2 Tf 44 409 Td (\225) Tj 9 0 Td (Translated NASA\226ISRO NISAR satellite radar pass data along Mayon's river channels into plain-language) Tj ET
-BT /F1 9.2 Tf 53 397.5 Td (2D and 3D lahar risk visualizations for Albay residents. Live App: bontojamesrod.github.io/Mayon-Radar-Watch) Tj ET
+BT /F2 9.8 Tf 36 465 Td (Mayon Radar Watch \227 NASA Space Apps Challenge 2026, Legazpi City) Tj ET
+BT /F3 9.4 Tf 522 465 Td (Nov 2026) Tj ET
+BT /F3 9.4 Tf 36 453 Td (Product Designer & UX Researcher \227 Team Angkol Claude  |  2D/3D Web Map, NISAR SAR Data) Tj ET
+BT /F1 9.2 Tf 44 440 Td (\225) Tj 9 0 Td (Contributed product design and UX research for a 4-person entry that won Challenge Winner \("Dancing with) Tj ET
+BT /F1 9.2 Tf 53 428.5 Td (the SARs"\), 2nd Runner Up, Best Local Disaster Insight, and NASA Space Apps Global Nominee \(2026\).) Tj ET
+BT /F1 9.2 Tf 44 416 Td (\225) Tj 9 0 Td (Translated NASA\226ISRO NISAR satellite radar pass data along Mayon's river channels into plain-language) Tj ET
+BT /F1 9.2 Tf 53 404.5 Td (2D and 3D lahar risk visualizations for Albay residents. Live App: bontojamesrod.github.io/Mayon-Radar-Watch) Tj ET
 
-BT /F2 10 Tf 36 373 Td (HONORS & SCHOLARSHIPS) Tj ET
-0.7 w 36 369 m 559 369 l S
-BT /F2 9.6 Tf 36 356 Td (SM Foundation College Scholar) Tj ET
-BT /F1 9.3 Tf 172 356 Td ( \227 SM Foundation, Inc.  \(Awarded for academic merit\)) Tj ET
-BT /F3 9.4 Tf 523 356 Td (Aug 2024) Tj ET
-BT /F2 9.6 Tf 36 342 Td (NASA Space Apps Challenge 2026 \227 Legazpi City) Tj ET
-BT /F3 9.4 Tf 522 342 Td (Nov 2026) Tj ET
-BT /F1 9.2 Tf 44 330 Td (\225) Tj 9 0 Td (Global Nominee \(Global Judging 2026\), Challenge Winner \("Dancing with the SARs"\), 2nd Runner Up, and) Tj ET
-BT /F1 9.2 Tf 53 318.5 Td (Best Local Disaster Insight as Product Designer & UX Researcher for Mayon Radar Watch.) Tj ET
+BT /F2 10 Tf 36 381 Td (CERTIFICATIONS) Tj ET
+0.7 w 36 377 m 559 377 l S
+BT /F2 9.5 Tf 36 364 Td (Programming \(Java\) NC III) Tj ET
+BT /F1 9.2 Tf 152 364 Td ( \227 TESDA TWSP, NRG Info-Tech Institute Inc. \(360 h training\)) Tj ET
+BT /F3 9.4 Tf 524 364 Td (Sep 2026) Tj ET
+BT /F2 9.5 Tf 36 351 Td (Supervised Industry Learning \227 Programming \(Java\) NC III) Tj ET
+BT /F1 9.2 Tf 289 351 Td ( \227 Accelerate Integrated Solutions \(120 h\)) Tj ET
+BT /F3 9.4 Tf 523 351 Td (Aug 2026) Tj ET
 
-BT /F2 10 Tf 36 294 Td (LEADERSHIP) Tj ET
-0.7 w 36 290 m 559 290 l S
-BT /F2 9.8 Tf 36 277 Td (BU Institute of Computer Engineers \(ICpEP.se-BU\)) Tj ET
-BT /F3 9.4 Tf 482 277 Td (Aug 2026 \226 Present) Tj ET
-BT /F3 9.4 Tf 36 265 Td (Academic Director \227 Polangui, Bicol Region, On-site) Tj ET
-BT /F1 9.2 Tf 44 252 Td (\225) Tj 9 0 Td (Direct department-wide academic programs, technical workshops, and student engineering initiatives for) Tj ET
-BT /F1 9.2 Tf 53 240.5 Td (Bicol University Computer Engineering students.) Tj ET
-BT /F1 9.2 Tf 44 228 Td (\225) Tj 9 0 Td (Served as Event Head for CpE Challenge 2026 \(Breadboarding Competition\), designing technical mechanics) Tj ET
-BT /F1 9.2 Tf 53 216.5 Td (and coordinating 40 facilitators and participants on-site; led CPELympics 2026 awarding ceremonies.) Tj ET
+BT /F2 10 Tf 36 328 Td (HONORS & SCHOLARSHIPS) Tj ET
+0.7 w 36 324 m 559 324 l S
+BT /F2 9.5 Tf 36 311 Td (SM Foundation College Scholar) Tj ET
+BT /F1 9.2 Tf 172 311 Td ( \227 SM Foundation, Inc. \(Awarded for academic merit\)) Tj ET
+BT /F3 9.4 Tf 523 311 Td (Aug 2024) Tj ET
+BT /F2 9.5 Tf 36 298 Td (NASA Space Apps Challenge 2026 \227 Legazpi City) Tj ET
+BT /F1 9.2 Tf 249 298 Td ( \227 Global Nominee, Challenge Winner, 2nd Runner Up) Tj ET
+BT /F3 9.4 Tf 522 298 Td (Nov 2026) Tj ET
 
-BT /F2 10 Tf 36 192 Td (TECHNICAL SKILLS) Tj ET
-0.7 w 36 188 m 559 188 l S
-BT /F1 9.2 Tf 44 175 Td (\225) Tj ET
-BT /F2 9.2 Tf 53 175 Td (Data & Systems:) Tj ET
-BT /F1 9.2 Tf 123 175 Td (SQL \(Schema Design, Queries, Shared Session Layer\), Relational Databases, Auth & RBAC) Tj ET
-BT /F1 9.2 Tf 44 162 Td (\225) Tj ET
-BT /F2 9.2 Tf 53 162 Td (Design & Interfaces:) Tj ET
-BT /F1 9.2 Tf 139 162 Td (Desktop & Web UI Integration, Product Design, UX Research, Responsive Web Layout) Tj ET
-BT /F1 9.2 Tf 44 149 Td (\225) Tj ET
-BT /F2 9.2 Tf 53 149 Td (Leadership & Ops:) Tj ET
-BT /F1 9.2 Tf 133 149 Td (Project Management, Team Leadership, Technical Event Operations, Module Integration) Tj ET
+BT /F2 10 Tf 36 275 Td (LEADERSHIP) Tj ET
+0.7 w 36 271 m 559 271 l S
+BT /F2 9.8 Tf 36 258 Td (BU Institute of Computer Engineers \(ICpEP.se-BU\)) Tj ET
+BT /F3 9.4 Tf 482 258 Td (Aug 2026 \226 Present) Tj ET
+BT /F3 9.4 Tf 36 246 Td (Academic Director \227 Polangui, Bicol Region, On-site) Tj ET
+BT /F1 9.2 Tf 44 233 Td (\225) Tj 9 0 Td (Direct department-wide academic programs, technical workshops, and student engineering initiatives for) Tj ET
+BT /F1 9.2 Tf 53 221.5 Td (Bicol University Computer Engineering students.) Tj ET
+BT /F1 9.2 Tf 44 209 Td (\225) Tj 9 0 Td (Served as Event Head for CpE Challenge 2026 \(Breadboarding Competition\), designing technical mechanics) Tj ET
+BT /F1 9.2 Tf 53 197.5 Td (and coordinating 40 facilitators and participants on-site; led CPELympics 2026 awarding ceremonies.) Tj ET
+
+BT /F2 10 Tf 36 174 Td (TECHNICAL SKILLS) Tj ET
+0.7 w 36 170 m 559 170 l S
+BT /F1 9.2 Tf 44 157 Td (\225) Tj ET
+BT /F2 9.2 Tf 53 157 Td (Languages & UI:) Tj ET
+BT /F1 9.2 Tf 125 157 Td (Java, Java Swing \(CardLayout & Unified UI Styling\), SQL, Responsive Web Layout) Tj ET
+BT /F1 9.2 Tf 44 144 Td (\225) Tj ET
+BT /F2 9.2 Tf 53 144 Td (Data & Architecture:) Tj ET
+BT /F1 9.2 Tf 141 144 Td (Java Database Connectivity \(JDBC\), Relational Schema Design, Staff Auth & RBAC) Tj ET
+BT /F1 9.2 Tf 44 131 Td (\225) Tj ET
+BT /F2 9.2 Tf 53 131 Td (Leadership & Design:) Tj ET
+BT /F1 9.2 Tf 145 131 Td (Project Management, Team Leadership, Technical Event Operations, Product UX Research) Tj ET
 endstream
 endobj
 xref
@@ -108,5 +116,5 @@ xref
 trailer
 << /Size 8 /Root 1 0 R >>
 startxref
-5740
+6160
 %%EOF
